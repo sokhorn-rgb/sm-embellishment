@@ -28,17 +28,30 @@
     {{-- Brand Favicon --}}
     <link rel="icon" type="image/webp" href="{{ asset('images/logo.webp') }}">
 
-    {{-- Fonts (Khmer & Latin Luxury Pairing) --}}
+    {{-- Google Fonts: Moulpali (Royal Traditional Headings & Navbar), Kantumruy Pro, Montserrat, Cormorant Garamond, Noto Serif Khmer --}}
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Kantumruy+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&family=Noto+Serif+Khmer:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="preload" href="{{ asset('fonts/kh-abc-fancy-italic.ttf') }}" as="font" type="font/ttf" crossorigin>
-    <link rel="preload" href="{{ asset('fonts/kh-abc-fancy.ttf') }}" as="font" type="font/ttf" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Kantumruy+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&family=Moulpali&family=Noto+Serif+Khmer:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    {{-- Prevent Theme Flash (FOUC) --}}
+    <script>
+        (function() {
+            try {
+                const savedTheme = localStorage.getItem('theme');
+                const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+                    document.documentElement.classList.add('dark');
+                } else {
+                    document.documentElement.classList.remove('dark');
+                }
+            } catch (e) {}
+        })();
+    </script>
 
     {{-- Vite Assets --}}
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
-<body class="bg-[#faf7f2] text-[#221d16] font-sans antialiased selection:bg-[#b38728] selection:text-white">
+<body class="bg-[#faf7f2] dark:bg-[#0c0a08] text-[#221d16] dark:text-[#f3ede2] font-sans antialiased selection:bg-[#b38728] selection:text-white transition-colors duration-500">
 
     {{-- Silk Page Transition Overlay (Haute Couture Curtain) --}}
     <div id="silk-page-curtain" class="fixed inset-0 z-[99990] bg-[#1a1510] flex flex-col items-center justify-center pointer-events-none transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)]" aria-hidden="true">

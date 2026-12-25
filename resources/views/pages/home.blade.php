@@ -125,7 +125,7 @@
 {{-- ============================================= --}}
 {{-- 2. PILLARS / ICONS ("យើងប៉ាក់ឌិន, អ្នកជាតួឯកដ៏ត្រចះត្រចង់") --}}
 {{-- ============================================= --}}
-<section id="pillars-section" class="py-28 bg-silk-alabaster relative overflow-hidden border-b border-[#e8ddcb]/70">
+<section id="pillars-section" class="py-24 sm:py-28 bg-silk-alabaster relative overflow-hidden border-b border-[#e8ddcb]/70">
     {{-- Ambient Gold Glow Orb --}}
     <div class="ambient-gold-glow -top-32 left-1/2 -translate-x-1/2 opacity-70"></div>
     <div class="ambient-gold-glow -bottom-32 -right-20 opacity-40"></div>
@@ -133,8 +133,8 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {{-- Section Title with Delicate Diamond Divider --}}
-        <div class="text-center max-w-3xl mx-auto mb-20 space-y-3">
-            <h2 class="text-xs sm:text-sm font-sans font-semibold tracking-wider text-gold-metallic uppercase">
+        <div class="text-center max-w-3xl mx-auto mb-14 sm:mb-16 space-y-3">
+            <h2 class="text-xl sm:text-2xl font-serif font-bold tracking-wide text-gold-metallic">
                 យើងប៉ាក់ឌិន, អ្នកជាតួឯកដ៏ត្រចះត្រចង់
             </h2>
             
@@ -148,7 +148,7 @@
                 <span class="h-[1px] w-14 bg-gradient-to-l from-transparent via-[#b38728]/40 to-[#b38728]"></span>
             </div>
 
-            <p class="text-xs sm:text-sm text-stone-600 font-sans leading-relaxed pt-1">
+            <p class="text-sm sm:text-base text-stone-600 dark:text-stone-300 font-sans leading-relaxed pt-1 max-w-2xl mx-auto">
                 ពីរ៉ូបមង្គលការកូនក្រមុំដ៏ប្រណីត រហូតដល់កម្រងសម្លៀកបំពាក់ដើរបង្ហាញម៉ូដលំដាប់អន្តរជាតិ យើងបង្កើតសិល្បៈប៉ាក់ឌិនដោយដៃដែលឆ្លុះបញ្ចាំងពីតម្លៃ និងភាពលេចធ្លោរបស់អ្នក។
             </p>
         </div>
@@ -157,9 +157,9 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7 text-center">
             
             {{-- Pillar 1: ក្បាច់ផ្កាចន្ទន៍ (Kbach Phka Chan - Royal Khmer Star Jasmine Motif) --}}
-            <div class="glass-couture rounded-2xl p-7 text-center space-y-4 group">
-                <div class="w-16 h-16 mx-auto flex items-center justify-center text-[#b38728] rounded-full bg-white/80 border border-[#e6d6ba] shadow-sm group-hover:scale-110 group-hover:border-[#b38728] group-hover:shadow-[0_4px_16px_rgba(179,135,40,0.25)] transition-all duration-300">
-                    <svg class="w-9 h-9" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+            <div class="glass-couture rounded-2xl p-6 sm:p-7 text-center space-y-3.5 group">
+                <div class="w-14 h-14 mx-auto flex items-center justify-center text-[#b38728] rounded-full bg-white/80 dark:bg-stone-800/80 border border-[#e6d6ba] dark:border-stone-700 shadow-sm group-hover:scale-110 group-hover:border-[#b38728] group-hover:shadow-[0_4px_16px_rgba(179,135,40,0.25)] transition-all duration-300">
+                    <svg class="w-8 h-8" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M24 4c2.5 5 5 7.5 10 10-5 2.5-7.5 5-10 10-2.5-5-5-7.5-10-10 5-2.5 7.5-5 10-10z" />
                         <path stroke-linecap="round" stroke-linejoin="round" d="M24 44c2.5-5 5-7.5 10-10-5-2.5-7.5-5-10-10-2.5 5-5 7.5-10 10 5 2.5 7.5 5 10 10z" />
                         <path stroke-linecap="round" stroke-linejoin="round" d="M4 24c5 2.5 7.5 5 10 10 2.5-5 5-7.5 10-10-5-2.5-7.5-5-10-10-2.5 5-5 7.5-10 10z" />
@@ -168,18 +168,18 @@
                         <circle cx="24" cy="24" r="1.5" fill="currentColor" />
                     </svg>
                 </div>
-                <h3 class="text-xs font-semibold tracking-wider text-[#231e17] font-sans group-hover:text-[#b38728] transition-colors">
+                <h3 class="text-sm sm:text-[15px] font-serif font-bold tracking-wide text-stone-900 dark:text-stone-100 group-hover:text-[#b38728] dark:group-hover:text-gold-light transition-colors">
                     ក្បូរក្បាច់ផ្កាចន្ទន៍ប្រណីត
                 </h3>
-                <p class="text-xs text-stone-500 leading-relaxed font-sans">
+                <p class="text-xs sm:text-[13px] text-stone-600 dark:text-stone-300 leading-relaxed font-sans">
                     រាល់គ្រាប់អង្កាំ ត្បូង និងសរសៃអំបោះ ត្រូវបានសម្រិតសម្រាំងតាមទម្រង់ម៉ូដ និងចំណូលចិត្តរបស់អ្នក។
                 </p>
             </div>
 
             {{-- Pillar 2: ក្បាច់ផ្ការំដួលក្បូរបុរាណ (Khmer Royal Romduol Blossom) --}}
-            <div class="glass-couture rounded-2xl p-7 text-center space-y-4 group">
-                <div class="w-16 h-16 mx-auto flex items-center justify-center text-[#b38728] rounded-full bg-white/80 border border-[#e6d6ba] shadow-sm group-hover:scale-110 group-hover:border-[#b38728] group-hover:shadow-[0_4px_16px_rgba(179,135,40,0.25)] transition-all duration-300">
-                    <svg class="w-9 h-9" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+            <div class="glass-couture rounded-2xl p-6 sm:p-7 text-center space-y-3.5 group">
+                <div class="w-14 h-14 mx-auto flex items-center justify-center text-[#b38728] rounded-full bg-white/80 dark:bg-stone-800/80 border border-[#e6d6ba] dark:border-stone-700 shadow-sm group-hover:scale-110 group-hover:border-[#b38728] group-hover:shadow-[0_4px_16px_rgba(179,135,40,0.25)] transition-all duration-300">
+                    <svg class="w-8 h-8" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M24 6c0 0-4 7-8 12 5 2 11 2 16 0-4-5-8-12-8-12z" />
                         <path stroke-linecap="round" stroke-linejoin="round" d="M8 32c0 0 8-1 13-5-2-5-5-10-10-10-2 5-3 15-3 15z" />
                         <path stroke-linecap="round" stroke-linejoin="round" d="M40 32c0 0-8-1-13-5 2-5 5-10 10-10 2 5 3 15 3 15z" />
@@ -188,18 +188,18 @@
                         <circle cx="24" cy="25" r="2.2" fill="currentColor" fill-opacity="0.3" />
                     </svg>
                 </div>
-                <h3 class="text-xs font-semibold tracking-wider text-[#231e17] font-sans group-hover:text-[#b38728] transition-colors">
+                <h3 class="text-sm sm:text-[15px] font-serif font-bold tracking-wide text-stone-900 dark:text-stone-100 group-hover:text-[#b38728] dark:group-hover:text-gold-light transition-colors">
                     ក្បាច់ផ្ការំដួលតាមតម្រូវការ
                 </h3>
-                <p class="text-xs text-stone-500 leading-relaxed font-sans">
+                <p class="text-xs sm:text-[13px] text-stone-600 dark:text-stone-300 leading-relaxed font-sans">
                     គំនិតច្នៃក្បូរក្បាច់ថ្មីៗ និងការធ្វើតេស្តគំរូក្រណាត់ផ្ទាល់ ដើម្បីធានាថាប្លែក និងទាក់ទាញបំផុត។
                 </p>
             </div>
 
             {{-- Pillar 3: ក្បាច់មង្កុដរាជនីខ្មែរ (Royal Khmer Mokot / Bridal Crown Filigree) --}}
-            <div class="glass-couture rounded-2xl p-7 text-center space-y-4 group">
-                <div class="w-16 h-16 mx-auto flex items-center justify-center text-[#b38728] rounded-full bg-white/80 border border-[#e6d6ba] shadow-sm group-hover:scale-110 group-hover:border-[#b38728] group-hover:shadow-[0_4px_16px_rgba(179,135,40,0.25)] transition-all duration-300">
-                    <svg class="w-9 h-9" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+            <div class="glass-couture rounded-2xl p-6 sm:p-7 text-center space-y-3.5 group">
+                <div class="w-14 h-14 mx-auto flex items-center justify-center text-[#b38728] rounded-full bg-white/80 dark:bg-stone-800/80 border border-[#e6d6ba] dark:border-stone-700 shadow-sm group-hover:scale-110 group-hover:border-[#b38728] group-hover:shadow-[0_4px_16px_rgba(179,135,40,0.25)] transition-all duration-300">
+                    <svg class="w-8 h-8" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M24 4v7m-3 5h6m-5 4h4" />
                         <path stroke-linecap="round" stroke-linejoin="round" d="M24 4l-4 12h8L24 4z" />
                         <path stroke-linecap="round" stroke-linejoin="round" d="M16 24h16l-2 8H18l-2-8z" />
@@ -208,18 +208,18 @@
                         <circle cx="24" cy="28" r="1.5" fill="currentColor" />
                     </svg>
                 </div>
-                <h3 class="text-xs font-semibold tracking-wider text-[#231e17] font-sans group-hover:text-[#b38728] transition-colors">
+                <h3 class="text-sm sm:text-[15px] font-serif font-bold tracking-wide text-stone-900 dark:text-stone-100 group-hover:text-[#b38728] dark:group-hover:text-gold-light transition-colors">
                     ក្បាច់មង្កុដប្រណីតឥតខ្ចោះ
                 </h3>
-                <p class="text-xs text-stone-500 leading-relaxed font-sans">
+                <p class="text-xs sm:text-[13px] text-stone-600 dark:text-stone-300 leading-relaxed font-sans">
                     ការប៉ាក់ដោយដៃពីជាងជំនាញច្បាស់លាស់ ធានាភាពស្មើ និងភាពជាប់មាំលើគ្រប់សាច់ក្រណាត់។
                 </p>
             </div>
 
             {{-- Pillar 4: ក្បាច់ស្បៃសូត្រ & អំបោះមាស (Khmer Sacred Sbai & Golden Embroidery Needle & Thread) --}}
-            <div class="glass-couture rounded-2xl p-7 text-center space-y-4 group">
-                <div class="w-16 h-16 mx-auto flex items-center justify-center text-[#b38728] rounded-full bg-white/80 border border-[#e6d6ba] shadow-sm group-hover:scale-110 group-hover:border-[#b38728] group-hover:shadow-[0_4px_16px_rgba(179,135,40,0.25)] transition-all duration-300">
-                    <svg class="w-9 h-9" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+            <div class="glass-couture rounded-2xl p-6 sm:p-7 text-center space-y-3.5 group">
+                <div class="w-14 h-14 mx-auto flex items-center justify-center text-[#b38728] rounded-full bg-white/80 dark:bg-stone-800/80 border border-[#e6d6ba] dark:border-stone-700 shadow-sm group-hover:scale-110 group-hover:border-[#b38728] group-hover:shadow-[0_4px_16px_rgba(179,135,40,0.25)] transition-all duration-300">
+                    <svg class="w-8 h-8" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M38 10L14 34m24-24l-4 4m4-4l-3-3c-.8-.8-2-.8-2.8 0l-1.4 1.4" />
                         <circle cx="37" cy="11" r="1" fill="currentColor" />
                         <path stroke-linecap="round" stroke-linejoin="round" d="M14 34c-4 4-8 2-8-2 0-6 8-8 12-6 5 2 8 8 6 13-2 5-8 7-13 4" />
@@ -227,10 +227,10 @@
                         <circle cx="18" cy="40" r="1.5" fill="currentColor" />
                     </svg>
                 </div>
-                <h3 class="text-xs font-semibold tracking-wider text-[#231e17] font-sans group-hover:text-[#b38728] transition-colors">
+                <h3 class="text-sm sm:text-[15px] font-serif font-bold tracking-wide text-stone-900 dark:text-stone-100 group-hover:text-[#b38728] dark:group-hover:text-gold-light transition-colors">
                     ក្បាច់ស្បៃសូត្រយូរអង្វែង
                 </h3>
-                <p class="text-xs text-stone-500 leading-relaxed font-sans">
+                <p class="text-xs sm:text-[13px] text-stone-600 dark:text-stone-300 leading-relaxed font-sans">
                     យើងបង្កើតស្នាដៃសិល្បៈលើសម្លៀកបំពាក់ ដែលរក្សាភាពស្រស់ស្អាតនិងចែងចាំងយូរអង្វែង។
                 </p>
             </div>
@@ -260,13 +260,13 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {{-- Section Header --}}
-        <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
-            <h2 class="text-xs sm:text-sm font-sans font-semibold tracking-wider text-gold-metallic uppercase">
+        <div class="text-center max-w-2xl mx-auto mb-14 sm:mb-16 space-y-3">
+            <h2 class="text-xl sm:text-2xl font-serif font-bold tracking-wide text-gold-metallic">
                 សេវាកម្មរបស់យើង
             </h2>
             <div class="flex items-center justify-center gap-3 text-[#b38728] py-1">
                 <span class="h-[1px] w-14 bg-gradient-to-r from-transparent via-[#b38728]/40 to-[#b38728]"></span>
-                <svg class="w-4 h-4 text-[#b38728]" viewBox="0 0 24 24" fill="currentColor">
+                <svg class="w-5 h-5 text-[#b38728]" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M12 2c.8 3 2.5 4.5 5 5-2.5.5-4.2 2-5 5-.8-3-2.5-4.5-5-5 2.5-.5 4.2-2 5-5zm0 10c.8 3 2.5 4.5 5 5-2.5.5-4.2 2-5 5-.8-3-2.5-4.5-5-5 2.5-.5 4.2-2 5-5z" />
                     <circle cx="12" cy="12" r="1.5" />
                 </svg>
@@ -281,17 +281,17 @@
             <a href="{{ route('services') }}" class="group relative aspect-[3/4] rounded-2xl overflow-hidden bg-stone-900 shadow-xl border border-[#b38728]/25 hover:border-[#b38728] transition-all duration-500 hover:-translate-y-2.5 hover:shadow-[0_24px_50px_-10px_rgba(179,135,40,0.38)] luxury-card-sheen block cursor-pointer">
                 <img src="https://images.unsplash.com/photo-1544078751-58fee2d8a03b?auto=format&fit=crop&w=800&q=80" alt="Full Couture Planning" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110 filter brightness-[0.82] group-hover:brightness-[0.96]">
                 <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent flex flex-col justify-end p-5 sm:p-6 text-center text-white">
-                    <div class="glass-couture-dark rounded-2xl p-5 text-center transform transition-all duration-500 group-hover:-translate-y-1">
-                        <div class="w-11 h-11 mx-auto mb-3 rounded-full border border-[#b38728]/60 bg-black/50 backdrop-blur-sm flex items-center justify-center text-[#d4af37] group-hover:bg-[#b38728] group-hover:text-white group-hover:border-[#ffd700] group-hover:scale-110 group-hover:shadow-[0_0_16px_rgba(212,175,55,0.6)] transition-all duration-300">
+                    <div class="glass-couture-dark rounded-2xl p-5 sm:p-6 text-center transform transition-all duration-500 group-hover:-translate-y-1">
+                        <div class="w-11 h-11 mx-auto mb-2.5 rounded-full border border-[#b38728]/60 bg-black/50 backdrop-blur-sm flex items-center justify-center text-[#d4af37] group-hover:bg-[#b38728] group-hover:text-white group-hover:border-[#ffd700] group-hover:scale-110 group-hover:shadow-[0_0_16px_rgba(212,175,55,0.6)] transition-all duration-300">
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" d="M19 5l-9 9m9-9l-3 3m3-3l-2-2a2 2 0 00-2.8 0L9.8 4.6M10 14c-3 3-6 1-6-2 0-4 6-5 9-4 4 1 6 6 4 10-2 4-6 5-10 3"/></svg>
                         </div>
-                        <h3 class="text-sm sm:text-base font-semibold tracking-wider mb-2 font-sans text-white group-hover:text-[#ffd700] transition-colors duration-300">
+                        <h3 class="text-sm sm:text-base font-serif font-bold tracking-wide mb-1.5 text-white group-hover:text-[#ffd700] transition-colors duration-300">
                             ប៉ាក់ឌិនកាត់ដេរកម្រិតខ្ពស់
                         </h3>
-                        <p class="text-xs text-stone-300 font-sans leading-relaxed mb-4 max-w-xs mx-auto group-hover:text-white transition-colors duration-300">
+                        <p class="text-xs sm:text-[13px] text-stone-200 font-sans leading-relaxed mb-3.5 max-w-xs mx-auto group-hover:text-white transition-colors duration-300">
                             យើងគ្រប់គ្រងរាល់ដំណើរការ ចាប់តាំងពីគំនូសព្រាងម៉ូដដំបូង រហូតដល់ការប៉ាក់សម្រេចជាស្ថាពរ។
                         </p>
-                        <div class="inline-flex items-center justify-center gap-2 text-xs font-sans font-semibold tracking-wider text-[#e6d6ba] group-hover:text-[#ffd700] transition-colors py-1 px-3.5 rounded-full border border-white/10 group-hover:border-[#b38728]/60 group-hover:bg-white/5">
+                        <div class="inline-flex items-center justify-center gap-2 text-xs sm:text-[13px] font-sans font-semibold tracking-wider text-[#e6d6ba] group-hover:text-[#ffd700] transition-colors py-1 px-3.5 rounded-full border border-white/10 group-hover:border-[#b38728]/60 group-hover:bg-white/5">
                             <span>ស្វែងយល់បន្ថែម</span>
                             <span class="group-hover:translate-x-1.5 transition-transform duration-300 font-bold">→</span>
                         </div>
@@ -303,17 +303,17 @@
             <a href="{{ route('services') }}" class="group relative aspect-[3/4] rounded-2xl overflow-hidden bg-stone-900 shadow-xl border border-[#b38728]/25 hover:border-[#b38728] transition-all duration-500 hover:-translate-y-2.5 hover:shadow-[0_24px_50px_-10px_rgba(179,135,40,0.38)] luxury-card-sheen block cursor-pointer">
                 <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80" alt="Bridal & Crystal Embellishment" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110 filter brightness-[0.82] group-hover:brightness-[0.96]">
                 <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent flex flex-col justify-end p-5 sm:p-6 text-center text-white">
-                    <div class="glass-couture-dark rounded-2xl p-5 text-center transform transition-all duration-500 group-hover:-translate-y-1">
-                        <div class="w-11 h-11 mx-auto mb-3 rounded-full border border-[#b38728]/60 bg-black/50 backdrop-blur-sm flex items-center justify-center text-[#d4af37] group-hover:bg-[#b38728] group-hover:text-white group-hover:border-[#ffd700] group-hover:scale-110 group-hover:shadow-[0_0_16px_rgba(212,175,55,0.6)] transition-all duration-300">
+                    <div class="glass-couture-dark rounded-2xl p-5 sm:p-6 text-center transform transition-all duration-500 group-hover:-translate-y-1">
+                        <div class="w-11 h-11 mx-auto mb-2.5 rounded-full border border-[#b38728]/60 bg-black/50 backdrop-blur-sm flex items-center justify-center text-[#d4af37] group-hover:bg-[#b38728] group-hover:text-white group-hover:border-[#ffd700] group-hover:scale-110 group-hover:shadow-[0_0_16px_rgba(212,175,55,0.6)] transition-all duration-300">
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" d="M12 3l3 4.5L12 12 9 7.5 12 3zm0 9l5 9H7l5-9zm8-4.5l-3 4.5 4 4.5 2-9h-3zm-16 0l3 4.5-4 4.5-2-9h3z"/></svg>
                         </div>
-                        <h3 class="text-sm sm:text-base font-semibold tracking-wider mb-2 font-sans text-white group-hover:text-[#ffd700] transition-colors duration-300">
+                        <h3 class="text-sm sm:text-base font-serif font-bold tracking-wide mb-1.5 text-white group-hover:text-[#ffd700] transition-colors duration-300">
                             ដាំគ្រាប់អង្កាំ & ត្បូងរ៉ូបកូនក្រមុំ
                         </h3>
-                        <p class="text-xs text-stone-300 font-sans leading-relaxed mb-4 max-w-xs mx-auto group-hover:text-white transition-colors duration-300">
+                        <p class="text-xs sm:text-[13px] text-stone-200 font-sans leading-relaxed mb-3.5 max-w-xs mx-auto group-hover:text-white transition-colors duration-300">
                             ការដាំត្បូងអូទ្រីស គ្រាប់អង្កាំថ្លៃថ្នូរ និងគុជខ្យងធម្មជាតិ យ៉ាងផ្ចិតផ្ចង់លើរ៉ូប និងស្បៃកូនក្រមុំ។
                         </p>
-                        <div class="inline-flex items-center justify-center gap-2 text-xs font-sans font-semibold tracking-wider text-[#e6d6ba] group-hover:text-[#ffd700] transition-colors py-1 px-3.5 rounded-full border border-white/10 group-hover:border-[#b38728]/60 group-hover:bg-white/5">
+                        <div class="inline-flex items-center justify-center gap-2 text-xs sm:text-[13px] font-sans font-semibold tracking-wider text-[#e6d6ba] group-hover:text-[#ffd700] transition-colors py-1 px-3.5 rounded-full border border-white/10 group-hover:border-[#b38728]/60 group-hover:bg-white/5">
                             <span>ស្វែងយល់បន្ថែម</span>
                             <span class="group-hover:translate-x-1.5 transition-transform duration-300 font-bold">→</span>
                         </div>
@@ -325,17 +325,17 @@
             <a href="{{ route('services') }}" class="group relative aspect-[3/4] rounded-2xl overflow-hidden bg-stone-900 shadow-xl border border-[#b38728]/25 hover:border-[#b38728] transition-all duration-500 hover:-translate-y-2.5 hover:shadow-[0_24px_50px_-10px_rgba(179,135,40,0.38)] luxury-card-sheen block cursor-pointer">
                 <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=800&q=80" alt="Custom Swatches" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110 filter brightness-[0.82] group-hover:brightness-[0.96]">
                 <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent flex flex-col justify-end p-5 sm:p-6 text-center text-white">
-                    <div class="glass-couture-dark rounded-2xl p-5 text-center transform transition-all duration-500 group-hover:-translate-y-1">
-                        <div class="w-11 h-11 mx-auto mb-3 rounded-full border border-[#b38728]/60 bg-black/40 backdrop-blur-sm flex items-center justify-center text-[#d4af37] group-hover:bg-[#b38728] group-hover:text-white group-hover:border-[#ffd700] group-hover:scale-110 group-hover:shadow-[0_0_16px_rgba(212,175,55,0.6)] transition-all duration-300">
+                    <div class="glass-couture-dark rounded-2xl p-5 sm:p-6 text-center transform transition-all duration-500 group-hover:-translate-y-1">
+                        <div class="w-11 h-11 mx-auto mb-2.5 rounded-full border border-[#b38728]/60 bg-black/40 backdrop-blur-sm flex items-center justify-center text-[#d4af37] group-hover:bg-[#b38728] group-hover:text-white group-hover:border-[#ffd700] group-hover:scale-110 group-hover:shadow-[0_0_16px_rgba(212,175,55,0.6)] transition-all duration-300">
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" d="M7 6a3 3 0 100 6 3 3 0 000-6zm0 0l11 11m-11 1a3 3 0 100-6 3 3 0 000 6zm0 0l11-11M14 10l3-3m-1 7l2 2"/></svg>
                         </div>
-                        <h3 class="text-sm sm:text-base font-semibold tracking-wider mb-2 font-sans text-white group-hover:text-[#ffd700] transition-colors duration-300">
+                        <h3 class="text-sm sm:text-base font-serif font-bold tracking-wide mb-1.5 text-white group-hover:text-[#ffd700] transition-colors duration-300">
                             ផលិតគំរូតេស្តក្រណាត់រហ័ស
                         </h3>
-                        <p class="text-xs text-stone-300 font-sans leading-relaxed mb-4 max-w-xs mx-auto group-hover:text-white transition-colors duration-300">
+                        <p class="text-xs sm:text-[13px] text-stone-200 font-sans leading-relaxed mb-3.5 max-w-xs mx-auto group-hover:text-white transition-colors duration-300">
                             ផ្ញើជូនគំរូតេស្តក្រណាត់ប៉ាក់ផ្ទាល់ក្នុងរយៈពេល ៤៨ ម៉ោង ដើម្បីឱ្យអ្នករចនាម៉ូដត្រួតពិនិត្យមុនកាត់ដេរ។
                         </p>
-                        <div class="inline-flex items-center justify-center gap-2 text-xs font-sans font-semibold tracking-wider text-[#e6d6ba] group-hover:text-[#ffd700] transition-colors py-1 px-3.5 rounded-full border border-white/10 group-hover:border-[#b38728]/60 group-hover:bg-white/5">
+                        <div class="inline-flex items-center justify-center gap-2 text-xs sm:text-[13px] font-sans font-semibold tracking-wider text-[#e6d6ba] group-hover:text-[#ffd700] transition-colors py-1 px-3.5 rounded-full border border-white/10 group-hover:border-[#b38728]/60 group-hover:bg-white/5">
                             <span>ស្វែងយល់បន្ថែម</span>
                             <span class="group-hover:translate-x-1.5 transition-transform duration-300 font-bold">→</span>
                         </div>
@@ -360,21 +360,21 @@
             
             {{-- Left Column: Editorial Text (Col-span 4) inside subtle glass container --}}
             <div class="lg:col-span-4 space-y-6">
-                <span class="text-xs font-sans font-semibold tracking-wider text-[#9b7529] uppercase block">
+                <span class="text-sm font-sans font-semibold tracking-wider text-[#9b7529] dark:text-[#d4af37] uppercase block">
                     ស្នាដៃឆ្នើមៗរបស់យើង
                 </span>
                 
-                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-serif font-normal text-[#221d16] leading-snug">
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-stone-900 dark:text-stone-100 leading-snug">
                     ដំណើររឿងមិនចេះរសាត់ <br>
                     <span class="italic font-serif text-gold-metallic">ត្រូវបានច្នៃឡើងយ៉ាងស្រស់ស្អាត</span>
                 </h2>
 
-                <p class="text-xs sm:text-sm text-stone-600 font-sans leading-relaxed">
+                <p class="text-base sm:text-lg text-stone-600 dark:text-stone-300 font-sans leading-relaxed">
                     ស្វែងយល់ពីស្នាដៃកាត់ដេរ និងប៉ាក់ឌិនជាក់ស្តែង សម្រាប់ពិធីមង្គលការ និងកម្មវិធីដើរបង្ហាញម៉ូដធំៗ ដែលយើងមានកិត្តិយសបានសហការផលិត។
                 </p>
 
                 <div class="pt-2">
-                    <a href="{{ route('portfolio') }}" class="btn-shimmer inline-flex items-center justify-center bg-[#b38728] hover:bg-[#996e1b] text-white px-8 py-3.5 rounded-full text-xs font-sans font-semibold tracking-wider transition-all shadow-md hover:shadow-lg">
+                    <a href="{{ route('portfolio') }}" class="btn-shimmer inline-flex items-center justify-center bg-[#b38728] hover:bg-[#996e1b] text-white px-8 py-3.5 rounded-full text-sm font-sans font-semibold tracking-wider transition-all shadow-md hover:shadow-lg">
                         មើលស្នាដៃទាំងអស់
                     </a>
                 </div>
@@ -388,10 +388,10 @@
                     <a href="{{ route('portfolio') }}" class="group aspect-[3/4] rounded-2xl overflow-hidden bg-stone-200 shadow-md relative cursor-pointer border-2 border-transparent hover:border-[#b38728] hover:-translate-y-3 hover:shadow-[0_20px_35px_-8px_rgba(179,135,40,0.35),0_10px_20px_-5px_rgba(0,0,0,0.15)] transition-all duration-500 ease-out block">
                         <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80" alt="Bridal Embroidery" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110 filter group-hover:brightness-[1.04]">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-5">
-                            <span class="text-[10px] font-sans font-semibold tracking-widest text-[#e6d6ba] uppercase transform translate-y-3 group-hover:translate-y-0 transition-transform duration-500">
+                            <span class="text-xs font-sans font-semibold tracking-widest text-[#e6d6ba] uppercase transform translate-y-3 group-hover:translate-y-0 transition-transform duration-500">
                                 Haute Couture
                             </span>
-                            <p class="text-xs sm:text-sm font-serif text-white font-medium flex items-center justify-between mt-1 transform translate-y-3 group-hover:translate-y-0 transition-transform duration-500 delay-75">
+                            <p class="text-sm sm:text-base font-serif text-white font-medium flex items-center justify-between mt-1 transform translate-y-3 group-hover:translate-y-0 transition-transform duration-500 delay-75">
                                 <span>ក្បាច់ប៉ាក់រ៉ូបមង្គលការ</span>
                                 <span class="w-7 h-7 rounded-full bg-[#b38728] text-white flex items-center justify-center text-xs shadow-md">→</span>
                             </p>
@@ -402,10 +402,10 @@
                     <a href="{{ route('portfolio') }}" class="group aspect-[3/4] rounded-2xl overflow-hidden bg-stone-200 shadow-md relative cursor-pointer border-2 border-transparent hover:border-[#b38728] hover:-translate-y-3 hover:shadow-[0_20px_35px_-8px_rgba(179,135,40,0.35),0_10px_20px_-5px_rgba(0,0,0,0.15)] transition-all duration-500 ease-out block">
                         <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=600&q=80" alt="Runway Table & Gown" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110 filter group-hover:brightness-[1.04]">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-5">
-                            <span class="text-[10px] font-sans font-semibold tracking-widest text-[#e6d6ba] uppercase transform translate-y-3 group-hover:translate-y-0 transition-transform duration-500">
+                            <span class="text-xs font-sans font-semibold tracking-widest text-[#e6d6ba] uppercase transform translate-y-3 group-hover:translate-y-0 transition-transform duration-500">
                                 Atelier Fashion
                             </span>
-                            <p class="text-xs sm:text-sm font-serif text-white font-medium flex items-center justify-between mt-1 transform translate-y-3 group-hover:translate-y-0 transition-transform duration-500 delay-75">
+                            <p class="text-sm sm:text-base font-serif text-white font-medium flex items-center justify-between mt-1 transform translate-y-3 group-hover:translate-y-0 transition-transform duration-500 delay-75">
                                 <span>ក្បាច់ប៉ាក់ដើរបង្ហាញម៉ូដ</span>
                                 <span class="w-7 h-7 rounded-full bg-[#b38728] text-white flex items-center justify-center text-xs shadow-md">→</span>
                             </p>
@@ -416,10 +416,10 @@
                     <a href="{{ route('portfolio') }}" class="group aspect-[3/4] rounded-2xl overflow-hidden bg-stone-200 shadow-md relative cursor-pointer border-2 border-transparent hover:border-[#b38728] hover:-translate-y-3 hover:shadow-[0_20px_35px_-8px_rgba(179,135,40,0.35),0_10px_20px_-5px_rgba(0,0,0,0.15)] transition-all duration-500 ease-out block">
                         <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=600&q=80" alt="Couture Floral Setting" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110 filter group-hover:brightness-[1.04]">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-5">
-                            <span class="text-[10px] font-sans font-semibold tracking-widest text-[#e6d6ba] uppercase transform translate-y-3 group-hover:translate-y-0 transition-transform duration-500">
+                            <span class="text-xs font-sans font-semibold tracking-widest text-[#e6d6ba] uppercase transform translate-y-3 group-hover:translate-y-0 transition-transform duration-500">
                                 Royal Craftsmanship
                             </span>
-                            <p class="text-xs sm:text-sm font-serif text-white font-medium flex items-center justify-between mt-1 transform translate-y-3 group-hover:translate-y-0 transition-transform duration-500 delay-75">
+                            <p class="text-sm sm:text-base font-serif text-white font-medium flex items-center justify-between mt-1 transform translate-y-3 group-hover:translate-y-0 transition-transform duration-500 delay-75">
                                 <span>ផ្កាផុស 3D & គ្រាប់អង្កាំ</span>
                                 <span class="w-7 h-7 rounded-full bg-[#b38728] text-white flex items-center justify-center text-xs shadow-md">→</span>
                             </p>
@@ -465,7 +465,7 @@
         
         {{-- Section Header with Delicate Diamond Divider --}}
         <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
-            <h2 class="text-xs sm:text-sm font-sans font-semibold tracking-wider text-gold-metallic uppercase">
+            <h2 class="text-sm sm:text-base font-sans font-semibold tracking-wider text-gold-metallic uppercase">
                 កញ្ចប់តម្លៃ និងសេវាកម្ម
             </h2>
             <div class="flex items-center justify-center gap-3 text-[#b38728] py-1">
@@ -476,37 +476,102 @@
                 </svg>
                 <span class="h-[1px] w-14 bg-gradient-to-l from-transparent via-[#b38728]/40 to-[#b38728]"></span>
             </div>
-            <p class="text-xs sm:text-sm text-stone-600 font-sans leading-relaxed">
+            <p class="text-sm sm:text-base text-stone-600 dark:text-stone-300 font-sans leading-relaxed">
                 តម្លៃប្រកបដោយតម្លាភាព ផ្អែកលើទំហំ និងកម្រិតនៃភាពផ្ចិតផ្ចង់នៃការងារកាត់ដេរសម្លៀកបំពាក់របស់អ្នក។
             </p>
         </div>
 
         {{-- 3 Pricing Cards Grid with Couture Glassmorphism --}}
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch pt-2">
             
             {{-- Plan 1: Boutique Capsule (Glass Couture) --}}
             <div class="group relative glass-couture rounded-3xl p-8 sm:p-9 flex flex-col justify-between">
+                {{-- Circular Rosette Rubber Stamp / Wax Seal Badge (SAVE 20%) --}}
+                <div class="absolute -top-3.5 -right-3 sm:-top-4 sm:-right-4 select-none pointer-events-none transform -rotate-12 group-hover:rotate-0 group-hover:scale-105 transition-all duration-300 z-20">
+                    <svg viewBox="0 0 140 140" class="w-20 h-20 sm:w-22 sm:h-22 drop-shadow-md" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="goldSealGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#d4af37" />
+                                <stop offset="50%" stop-color="#b38728" />
+                                <stop offset="100%" stop-color="#8a6519" />
+                            </linearGradient>
+                            <linearGradient id="goldRibbonGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#8a6519" />
+                                <stop offset="25%" stop-color="#b38728" />
+                                <stop offset="50%" stop-color="#d4af37" />
+                                <stop offset="75%" stop-color="#b38728" />
+                                <stop offset="100%" stop-color="#8a6519" />
+                            </linearGradient>
+                        </defs>
+
+                        {{-- Scalloped Rosette Outer Shape --}}
+                        <path d="M 121.0 70.0 Q 127.5 77.6 119.3 83.2 Q 123.6 92.2 114.2 95.5 Q 116.0 105.3 106.1 106.1 Q 105.3 116.0 95.5 114.2 Q 92.2 123.6 83.2 119.3 Q 77.6 127.5 70.0 121.0 Q 62.4 127.5 56.8 119.3 Q 47.8 123.6 44.5 114.2 Q 34.7 116.0 33.9 106.1 Q 24.0 105.3 25.8 95.5 Q 16.4 92.2 20.7 83.2 Q 12.5 77.6 19.0 70.0 Q 12.5 62.4 20.7 56.8 Q 16.4 47.8 25.8 44.5 Q 24.0 34.7 33.9 33.9 Q 34.7 24.0 44.5 25.8 Q 47.8 16.4 56.8 20.7 Q 62.4 12.5 70.0 19.0 Q 77.6 12.5 83.2 20.7 Q 92.2 16.4 95.5 25.8 Q 105.3 24.0 106.1 33.9 Q 116.0 34.7 114.2 44.5 Q 123.6 47.8 119.3 56.8 Q 127.5 62.4 121.0 70.0 Z" fill="url(#goldSealGrad1)" />
+
+                        {{-- White / Champagne Ring Band --}}
+                        <circle cx="70" cy="70" r="47" fill="#fffdfa" stroke="#8a6519" stroke-width="1.8" />
+                        <circle cx="70" cy="70" r="43.5" fill="none" stroke="#b38728" stroke-width="1" />
+
+                        {{-- Top Arc Text: SPECIAL OFFER --}}
+                        <path id="topTextArc1" d="M 33 70 A 37 37 0 0 1 107 70" fill="none" />
+                        <text font-family="system-ui, sans-serif" font-size="8.5" font-weight="800" fill="#8a6519" letter-spacing="1.2">
+                            <textPath href="#topTextArc1" startOffset="50%" text-anchor="middle">SPECIAL OFFER</textPath>
+                        </text>
+
+                        {{-- Bottom Arc Text: LIMITED TIME --}}
+                        <path id="bottomTextArc1" d="M 107 70 A 37 37 0 0 1 33 70" fill="none" />
+                        <text font-family="system-ui, sans-serif" font-size="8.5" font-weight="800" fill="#8a6519" letter-spacing="1.2">
+                            <textPath href="#bottomTextArc1" startOffset="50%" text-anchor="middle">LIMITED TIME</textPath>
+                        </text>
+
+                        {{-- Inner Center Disc --}}
+                        <circle cx="70" cy="70" r="30" fill="url(#goldSealGrad1)" stroke="#fffdfa" stroke-width="1.5" />
+
+                        {{-- Stars Top --}}
+                        <g fill="#fffdfa">
+                            <polygon points="58,50 59,53 62,53 59.5,55 60.5,58 58,56 55.5,58 56.5,55 54,53 57,53" />
+                            <polygon points="70,47 71.3,50.7 75,50.7 72,53 73.2,56.7 70,54.3 66.8,56.7 68,53 65,50.7 68.7,50.7" />
+                            <polygon points="82,50 83,53 86,53 83.5,55 84.5,58 82,56 79.5,58 80.5,55 78,53 81,53" />
+                        </g>
+
+                        {{-- Stars Bottom --}}
+                        <g fill="#fffdfa">
+                            <polygon points="58,86 59,89 62,89 59.5,91 60.5,94 58,92 55.5,94 56.5,91 54,89 57,89" />
+                            <polygon points="70,89 71.3,92.7 75,92.7 72,95 73.2,98.7 70,96.3 66.8,98.7 68,95 65,92.7 68.7,92.7" />
+                            <polygon points="82,86 83,89 86,89 83.5,91 84.5,94 82,92 79.5,94 80.5,91 78,89 81,89" />
+                        </g>
+
+                        {{-- Diagonal Banner across Center --}}
+                        <g transform="rotate(-18 70 70)">
+                            <polygon points="4,57 1,69 4,81 8,78 8,60" fill="#5c420e" />
+                            <polygon points="136,57 139,69 136,81 132,78 132,60" fill="#5c420e" />
+                            <rect x="5" y="56" width="130" height="26" rx="2" fill="url(#goldRibbonGrad1)" stroke="#fffdfa" stroke-width="2" />
+                            <rect x="7" y="58" width="126" height="22" rx="1" fill="none" stroke="#fffdfa" stroke-width="0.8" stroke-dasharray="2 2" />
+                            <text x="70" y="74.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="14.5" letter-spacing="1.5" fill="#ffffff" text-anchor="middle" style="filter: drop-shadow(0 1px 1px rgba(0,0,0,0.4));">SAVE 20%</text>
+                        </g>
+                    </svg>
+                </div>
+
                 <div>
-                    <div class="flex items-center justify-between mb-4">
-                        <h3 class="text-lg font-serif font-bold text-stone-900 group-hover:text-[#b38728] transition-colors">កញ្ចប់ទូទៅ</h3>
-                        <span class="text-[10px] font-sans font-semibold uppercase tracking-wider text-stone-600 px-3 py-1 rounded-full bg-white/80 border border-[#e8ddcb]">
+                    <div class="flex items-center gap-3 mb-4 pr-16">
+                        <h3 class="text-xl sm:text-2xl font-serif font-bold text-stone-900 group-hover:text-[#b38728] transition-colors">កញ្ចប់ទូទៅ</h3>
+                        <span class="text-xs font-sans font-semibold uppercase tracking-wider text-stone-600 px-3 py-0.5 rounded-full bg-white/80 border border-[#e8ddcb]">
                             Capsule
                         </span>
                     </div>
-                    <p class="text-xs text-stone-500 font-sans leading-relaxed mb-6">
+                    <p class="text-sm text-stone-600 dark:text-stone-300 font-sans leading-relaxed mb-6 pr-12">
                         ស័ក្តិសមសម្រាប់អ្នករចនាម៉ូដថ្មីថ្មោង ឬការផលិតគំរូដំបូងដែលត្រូវការភាពផ្ចិតផ្ចង់។
                     </p>
 
                     <div class="mb-6 pb-6 border-b border-[#e8ddcb]/70">
-                        <div class="flex items-baseline gap-1">
-                            <span class="text-3xl sm:text-4xl font-serif font-bold text-gold-metallic">$450</span>
-                            <span class="text-xs text-stone-500 font-sans">/ ក្នុងមួយគម្រោង</span>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-4xl sm:text-5xl font-serif font-bold text-gold-metallic">$450</span>
+                            <span class="text-sm sm:text-base text-stone-500 font-sans">/ ក្នុងមួយគម្រោង</span>
                         </div>
-                        <p class="text-[11px] text-stone-400 font-sans mt-1">តម្លៃចាប់ផ្តើមសម្រាប់គំរូ ឬឈុតតូច</p>
+                        <p class="text-xs sm:text-[13px] text-stone-400 font-sans mt-1.5">តម្លៃចាប់ផ្តើមសម្រាប់គំរូ ឬឈុតតូច</p>
                     </div>
 
                     {{-- Features List --}}
-                    <ul class="space-y-3.5 text-xs text-stone-600 font-sans mb-8">
+                    <ul class="space-y-4 text-sm text-stone-700 dark:text-stone-300 font-sans mb-8">
                         <li class="flex items-start gap-3">
                             <svg class="w-4 h-4 text-[#b38728] shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
                             <span>ផលិតគំរូសាកល្បងរហូតដល់ ៣ ឈុត</span>
@@ -526,20 +591,80 @@
                     </ul>
                 </div>
 
-                <a href="{{ route('contact') }}" class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-full bg-white/90 hover:bg-[#b38728] hover:text-white text-stone-800 border border-[#e8ddcb] hover:border-[#b38728] font-sans font-semibold text-xs tracking-wider transition-all shadow-sm hover:shadow-md">
+                <a href="{{ route('contact') }}" class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-full bg-white/90 hover:bg-[#b38728] hover:text-white text-stone-800 border border-[#e8ddcb] hover:border-[#b38728] font-sans font-semibold text-sm tracking-wider transition-all shadow-sm hover:shadow-md">
                     ជ្រើសរើសកញ្ចប់នេះ
                 </a>
             </div>
 
             {{-- Plan 2: Atelier Runway (Featured Glass Couture Gold) --}}
             <div class="group relative glass-couture-gold rounded-3xl p-8 sm:p-9 flex flex-col justify-between transform lg:-translate-y-3">
-                {{-- Khmer Corner Kbach Filigree (Top Left & Top Right) --}}
-                <div class="absolute top-3 left-3 text-[#b38728]/35 pointer-events-none">
-                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 18V6a3 3 0 013-3h12M3 10c3 0 5-2 5-5M6 3c0 3 2 5 5 5"/>
+                {{-- Circular Rosette Rubber Stamp / Wax Seal Badge (SAVE 20%) --}}
+                <div class="absolute -top-3.5 -right-3 sm:-top-4 sm:-right-4 select-none pointer-events-none transform -rotate-12 group-hover:rotate-0 group-hover:scale-105 transition-all duration-300 z-20">
+                    <svg viewBox="0 0 140 140" class="w-20 h-20 sm:w-22 sm:h-22 drop-shadow-md" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="goldSealGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#d4af37" />
+                                <stop offset="50%" stop-color="#b38728" />
+                                <stop offset="100%" stop-color="#8a6519" />
+                            </linearGradient>
+                            <linearGradient id="goldRibbonGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#8a6519" />
+                                <stop offset="25%" stop-color="#b38728" />
+                                <stop offset="50%" stop-color="#d4af37" />
+                                <stop offset="75%" stop-color="#b38728" />
+                                <stop offset="100%" stop-color="#8a6519" />
+                            </linearGradient>
+                        </defs>
+
+                        {{-- Scalloped Rosette Outer Shape --}}
+                        <path d="M 121.0 70.0 Q 127.5 77.6 119.3 83.2 Q 123.6 92.2 114.2 95.5 Q 116.0 105.3 106.1 106.1 Q 105.3 116.0 95.5 114.2 Q 92.2 123.6 83.2 119.3 Q 77.6 127.5 70.0 121.0 Q 62.4 127.5 56.8 119.3 Q 47.8 123.6 44.5 114.2 Q 34.7 116.0 33.9 106.1 Q 24.0 105.3 25.8 95.5 Q 16.4 92.2 20.7 83.2 Q 12.5 77.6 19.0 70.0 Q 12.5 62.4 20.7 56.8 Q 16.4 47.8 25.8 44.5 Q 24.0 34.7 33.9 33.9 Q 34.7 24.0 44.5 25.8 Q 47.8 16.4 56.8 20.7 Q 62.4 12.5 70.0 19.0 Q 77.6 12.5 83.2 20.7 Q 92.2 16.4 95.5 25.8 Q 105.3 24.0 106.1 33.9 Q 116.0 34.7 114.2 44.5 Q 123.6 47.8 119.3 56.8 Q 127.5 62.4 121.0 70.0 Z" fill="url(#goldSealGrad2)" />
+
+                        {{-- White / Champagne Ring Band --}}
+                        <circle cx="70" cy="70" r="47" fill="#fffdfa" stroke="#8a6519" stroke-width="1.8" />
+                        <circle cx="70" cy="70" r="43.5" fill="none" stroke="#b38728" stroke-width="1" />
+
+                        {{-- Top Arc Text: BEST SELLER --}}
+                        <path id="topTextArc2" d="M 33 70 A 37 37 0 0 1 107 70" fill="none" />
+                        <text font-family="system-ui, sans-serif" font-size="8.5" font-weight="800" fill="#8a6519" letter-spacing="1.2">
+                            <textPath href="#topTextArc2" startOffset="50%" text-anchor="middle">BEST SELLER</textPath>
+                        </text>
+
+                        {{-- Bottom Arc Text: LIMITED TIME --}}
+                        <path id="bottomTextArc2" d="M 107 70 A 37 37 0 0 1 33 70" fill="none" />
+                        <text font-family="system-ui, sans-serif" font-size="8.5" font-weight="800" fill="#8a6519" letter-spacing="1.2">
+                            <textPath href="#bottomTextArc2" startOffset="50%" text-anchor="middle">LIMITED TIME</textPath>
+                        </text>
+
+                        {{-- Inner Center Disc --}}
+                        <circle cx="70" cy="70" r="30" fill="url(#goldSealGrad2)" stroke="#fffdfa" stroke-width="1.5" />
+
+                        {{-- Stars Top --}}
+                        <g fill="#fffdfa">
+                            <polygon points="58,50 59,53 62,53 59.5,55 60.5,58 58,56 55.5,58 56.5,55 54,53 57,53" />
+                            <polygon points="70,47 71.3,50.7 75,50.7 72,53 73.2,56.7 70,54.3 66.8,56.7 68,53 65,50.7 68.7,50.7" />
+                            <polygon points="82,50 83,53 86,53 83.5,55 84.5,58 82,56 79.5,58 80.5,55 78,53 81,53" />
+                        </g>
+
+                        {{-- Stars Bottom --}}
+                        <g fill="#fffdfa">
+                            <polygon points="58,86 59,89 62,89 59.5,91 60.5,94 58,92 55.5,94 56.5,91 54,89 57,89" />
+                            <polygon points="70,89 71.3,92.7 75,92.7 72,95 73.2,98.7 70,96.3 66.8,98.7 68,95 65,92.7 68.7,92.7" />
+                            <polygon points="82,86 83,89 86,89 83.5,91 84.5,94 82,92 79.5,94 80.5,91 78,89 81,89" />
+                        </g>
+
+                        {{-- Diagonal Banner across Center --}}
+                        <g transform="rotate(-18 70 70)">
+                            <polygon points="4,57 1,69 4,81 8,78 8,60" fill="#5c420e" />
+                            <polygon points="136,57 139,69 136,81 132,78 132,60" fill="#5c420e" />
+                            <rect x="5" y="56" width="130" height="26" rx="2" fill="url(#goldRibbonGrad2)" stroke="#fffdfa" stroke-width="2" />
+                            <rect x="7" y="58" width="126" height="22" rx="1" fill="none" stroke="#fffdfa" stroke-width="0.8" stroke-dasharray="2 2" />
+                            <text x="70" y="74.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="14.5" letter-spacing="1.5" fill="#ffffff" text-anchor="middle" style="filter: drop-shadow(0 1px 1px rgba(0,0,0,0.4));">SAVE 20%</text>
+                        </g>
                     </svg>
                 </div>
-                <div class="absolute top-3 right-3 text-[#b38728]/35 pointer-events-none scale-x-[-1]">
+
+                {{-- Khmer Corner Kbach Filigree (Top Left) --}}
+                <div class="absolute top-3 left-3 text-[#b38728]/35 pointer-events-none">
                     <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M3 18V6a3 3 0 013-3h12M3 10c3 0 5-2 5-5M6 3c0 3 2 5 5 5"/>
                     </svg>
@@ -547,33 +672,33 @@
 
                 {{-- Popular Badge with Khmer Ornament --}}
                 <div class="absolute -top-3.5 left-1/2 -translate-x-1/2">
-                    <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-[10px] font-sans font-semibold tracking-wider uppercase bg-[#b38728] text-white shadow-md animate-gold-halo">
+                    <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs font-sans font-semibold tracking-wider uppercase bg-[#b38728] text-white shadow-md animate-gold-halo">
                         <span>❖</span>
                         <span>ពេញនិយមបំផុត</span>
                     </span>
                 </div>
 
                 <div>
-                    <div class="flex items-center justify-between mb-4 mt-1">
-                        <h3 class="text-lg font-serif font-bold text-stone-900 group-hover:text-[#996e1b] transition-colors">កញ្ចប់អស្ចារ្យ</h3>
-                        <span class="text-[10px] font-sans font-semibold uppercase tracking-wider text-[#b38728] px-3 py-1 rounded-full bg-[#b38728]/15 border border-[#b38728]/30">
+                    <div class="flex items-center gap-3 mb-4 mt-1 pr-16">
+                        <h3 class="text-xl sm:text-2xl font-serif font-bold text-stone-900 group-hover:text-[#996e1b] transition-colors">កញ្ចប់អស្ចារ្យ</h3>
+                        <span class="text-xs font-sans font-semibold uppercase tracking-wider text-[#b38728] px-3 py-0.5 rounded-full bg-[#b38728]/15 border border-[#b38728]/30">
                             Runway
                         </span>
                     </div>
-                    <p class="text-xs text-stone-600 font-sans leading-relaxed mb-6">
+                    <p class="text-sm text-stone-600 dark:text-stone-300 font-sans leading-relaxed mb-6 pr-12">
                         ការប៉ាក់ក្បូរក្បាច់ច្រើនជាន់ ផ្កាផុស 3D និងការដាំគ្រាប់ត្បូងអូទ្រីសចែងចាំង។
                     </p>
 
                     <div class="mb-6 pb-6 border-b border-[#b38728]/25">
-                        <div class="flex items-baseline gap-1">
-                            <span class="text-3xl sm:text-4xl font-serif font-bold text-gold-metallic">$1,250</span>
-                            <span class="text-xs text-stone-500 font-sans">/ ក្នុងមួយគម្រោង</span>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-4xl sm:text-5xl font-serif font-bold text-gold-metallic">$1,250</span>
+                            <span class="text-sm sm:text-base text-stone-500 font-sans">/ ក្នុងមួយគម្រោង</span>
                         </div>
-                        <p class="text-[11px] text-[#b38728] font-sans mt-1">កញ្ចប់ពេញលេញ ជាមួយប្រធានជាងជំនាញផ្ទាល់</p>
+                        <p class="text-xs sm:text-[13px] text-[#b38728] font-sans font-medium mt-1.5">កញ្ចប់ពេញលេញ ជាមួយប្រធានជាងជំនាញផ្ទាល់</p>
                     </div>
 
                     {{-- Features List --}}
-                    <ul class="space-y-3.5 text-xs text-stone-700 font-sans mb-8">
+                    <ul class="space-y-4 text-sm text-stone-700 dark:text-stone-300 font-sans mb-8">
                         <li class="flex items-start gap-3">
                             <svg class="w-4 h-4 text-[#b38728] shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
                             <span class="font-medium">សម្រាប់សម្លៀកបំពាក់រហូតដល់ ១០ ឈុត</span>
@@ -597,7 +722,7 @@
                     </ul>
                 </div>
 
-                <a href="{{ route('contact') }}" class="btn-shimmer w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-full bg-[#b38728] hover:bg-[#996e1b] text-white font-sans font-semibold text-xs tracking-wider transition-all shadow-md hover:shadow-lg">
+                <a href="{{ route('contact') }}" class="btn-shimmer w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-full bg-[#b38728] hover:bg-[#996e1b] text-white font-sans font-semibold text-sm tracking-wider transition-all shadow-md hover:shadow-lg">
                     កក់សេវាកម្មឥឡូវនេះ
                 </a>
             </div>
@@ -606,24 +731,24 @@
             <div class="group relative glass-couture rounded-3xl p-8 sm:p-9 flex flex-col justify-between">
                 <div>
                     <div class="flex items-center justify-between mb-4">
-                        <h3 class="text-lg font-serif font-bold text-stone-900 group-hover:text-[#b38728] transition-colors">កញ្ចប់ពិសេស</h3>
-                        <span class="text-[10px] font-sans font-semibold uppercase tracking-wider text-stone-600 px-3 py-1 rounded-full bg-white/80 border border-[#e8ddcb]">
+                        <h3 class="text-xl sm:text-2xl font-serif font-bold text-stone-900 group-hover:text-[#b38728] transition-colors">កញ្ចប់ពិសេស</h3>
+                        <span class="text-xs font-sans font-semibold uppercase tracking-wider text-stone-600 px-3 py-0.5 rounded-full bg-white/80 border border-[#e8ddcb]">
                             Bespoke
                         </span>
                     </div>
-                    <p class="text-xs text-stone-500 font-sans leading-relaxed mb-6">
+                    <p class="text-sm text-stone-600 dark:text-stone-300 font-sans leading-relaxed mb-6">
                         សម្រាប់ហាងកាត់ដេរលំដាប់កំពូល រ៉ូបកូនក្រមុំ និងម៉ាកម៉ូដអន្តរជាតិ។
                     </p>
 
                     <div class="mb-6 pb-6 border-b border-[#e8ddcb]/70">
-                        <div class="flex items-baseline gap-1">
-                            <span class="text-3xl sm:text-4xl font-serif font-bold text-gold-metallic">តាមការចរចា</span>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-4xl sm:text-5xl font-serif font-bold text-gold-metallic">តាមការចរចា</span>
                         </div>
-                        <p class="text-[11px] text-stone-400 font-sans mt-1">ផ្អែកលើកម្រិតនៃភាពលម្អិត និងកម្រិតសាច់ក្រណាត់</p>
+                        <p class="text-xs sm:text-[13px] text-stone-400 font-sans mt-1.5">ផ្អែកលើកម្រិតនៃភាពលម្អិត និងកម្រិតសាច់ក្រណាត់</p>
                     </div>
 
                     {{-- Features List --}}
-                    <ul class="space-y-3.5 text-xs text-stone-600 font-sans mb-8">
+                    <ul class="space-y-4 text-sm text-stone-700 dark:text-stone-300 font-sans mb-8">
                         <li class="flex items-start gap-3">
                             <svg class="w-4 h-4 text-[#b38728] shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
                             <span>ការផលិតតាមការបញ្ជាទិញពិសេសគ្មានដែនកំណត់</span>
@@ -647,7 +772,7 @@
                     </ul>
                 </div>
 
-                <a href="{{ route('contact') }}" class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-full bg-white/90 hover:bg-[#b38728] hover:text-white text-stone-800 border border-[#e8ddcb] hover:border-[#b38728] font-sans font-semibold text-xs tracking-wider transition-all shadow-sm hover:shadow-md">
+                <a href="{{ route('contact') }}" class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-full bg-white/90 hover:bg-[#b38728] hover:text-white text-stone-800 border border-[#e8ddcb] hover:border-[#b38728] font-sans font-semibold text-sm tracking-wider transition-all shadow-sm hover:shadow-md">
                     ស្នើសុំការពិគ្រោះយោបល់
                 </a>
             </div>
@@ -703,35 +828,35 @@
         
         {{-- Floating Glassmorphism Quote Capsule --}}
         <div class="glass-couture rounded-3xl p-8 sm:p-12 md:p-14 border border-[#b38728]/35 shadow-2xl space-y-6 relative">
-            <h2 class="text-xs sm:text-sm font-sans font-semibold tracking-wider text-gold-metallic uppercase">
+            <h2 class="text-xl sm:text-2xl font-serif font-bold tracking-wide text-gold-metallic">
                 ចំណាប់អារម្មណ៍ពីអតិថិជន
             </h2>
 
             <div class="flex items-center justify-center gap-3 text-[#b38728] py-1">
-                <span class="h-[1px] w-14 bg-gradient-to-r from-transparent via-[#b38728]/40 to-[#b38728]"></span>
-                <svg class="w-4 h-4 text-[#b38728]" viewBox="0 0 24 24" fill="currentColor">
+                <span class="h-[1px] w-16 bg-gradient-to-r from-transparent via-[#b38728]/40 to-[#b38728]"></span>
+                <svg class="w-5 h-5 text-[#b38728]" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M12 2c.8 3 2.5 4.5 5 5-2.5.5-4.2 2-5 5-.8-3-2.5-4.5-5-5 2.5-.5 4.2-2 5-5zm0 10c.8 3 2.5 4.5 5 5-2.5.5-4.2 2-5 5-.8-3-2.5-4.5-5-5 2.5-.5 4.2-2 5-5z" />
                     <circle cx="12" cy="12" r="1.5" />
                 </svg>
-                <span class="h-[1px] w-14 bg-gradient-to-l from-transparent via-[#b38728]/40 to-[#b38728]"></span>
+                <span class="h-[1px] w-16 bg-gradient-to-l from-transparent via-[#b38728]/40 to-[#b38728]"></span>
             </div>
 
             <div class="py-2">
-                <p class="text-base sm:text-lg md:text-xl font-serif text-[#241e17] leading-relaxed max-w-2xl mx-auto">
-                    <span class="text-3xl sm:text-4xl font-serif text-gold-metallic mr-1.5">“</span>
+                <p class="text-base sm:text-lg md:text-xl font-serif text-[#241e17] dark:text-stone-100 leading-relaxed max-w-2xl mx-auto">
+                    <span class="text-2xl sm:text-3xl font-serif text-gold-metallic mr-1.5">“</span>
                     SM Embellishment បានធ្វើឱ្យកម្រងស្នាដៃលើឆាកដើរបង្ហាញម៉ូដរបស់យើងក្លាយជាការពិត។ ការយកចិត្តទុកដាក់លើរាល់ព័ត៌មានលម្អិត ភាពច្នៃប្រឌិត និងស្នាដៃដេរដោយដៃដ៏ផ្ចិតផ្ចង់របស់ពួកគេ គឺលើសពីអ្វីដែលយើងបានស្រមៃ។ យើងពិតជាពេញចិត្តជាខ្លាំង!
-                    <span class="text-3xl sm:text-4xl font-serif text-gold-metallic ml-1.5">”</span>
+                    <span class="text-2xl sm:text-3xl font-serif text-gold-metallic ml-1.5">”</span>
                 </p>
             </div>
 
-            <p class="text-xs font-sans font-semibold tracking-wider uppercase text-stone-500">
+            <p class="text-xs sm:text-sm font-sans font-semibold tracking-wider uppercase text-stone-600 dark:text-stone-300">
                 — អេមីលី & ជេមស៍, ហាងច្នៃម៉ូដជាន់ខ្ពស់
             </p>
 
             <div class="flex items-center justify-center gap-2 pt-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-[#b38728]"></span>
-                <span class="w-1.5 h-1.5 rounded-full bg-stone-300"></span>
-                <span class="w-1.5 h-1.5 rounded-full bg-stone-300"></span>
+                <span class="w-2 h-2 rounded-full bg-[#b38728]"></span>
+                <span class="w-2 h-2 rounded-full bg-stone-300 dark:bg-stone-600"></span>
+                <span class="w-2 h-2 rounded-full bg-stone-300 dark:bg-stone-600"></span>
             </div>
         </div>
 
@@ -761,17 +886,17 @@
             
             {{-- Left Text in Glass Couture Framing --}}
             <div class="lg:col-span-6 glass-couture rounded-3xl p-8 sm:p-12 border border-[#b38728]/35 shadow-xl space-y-6">
-                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-serif font-normal text-[#221d16] leading-tight">
+                <h2 class="text-xl sm:text-2xl lg:text-3xl font-serif font-bold text-stone-900 dark:text-stone-100 leading-tight">
                     ចាប់ផ្តើមរៀបចំ <br>
                     <span class="italic font-serif text-gold-metallic">ភាពស្រស់ស្អាតរបស់អ្នក</span>
                 </h2>
 
-                <p class="text-xs sm:text-sm text-stone-600 font-sans leading-relaxed max-w-md">
+                <p class="text-sm sm:text-base text-stone-600 dark:text-stone-300 font-sans leading-relaxed max-w-md">
                     យើងរីករាយនឹងស្តាប់នូវគំនិតច្នៃប្រឌិតរបស់អ្នក និងជួយបង្កើតសិល្បៈប៉ាក់ឌិនដែលស័ក្តិសមបំផុតសម្រាប់អ្នក។
                 </p>
 
                 <div class="pt-2">
-                    <a href="{{ route('contact') }}" class="btn-shimmer inline-flex items-center justify-center bg-[#b38728] hover:bg-[#996e1b] text-white px-8 py-3.5 rounded-full text-xs font-sans font-semibold tracking-wider transition-all shadow-md hover:shadow-lg">
+                    <a href="{{ route('contact') }}" class="btn-shimmer inline-flex items-center justify-center bg-[#b38728] hover:bg-[#996e1b] text-white px-8 py-3.5 rounded-full text-xs sm:text-sm font-sans font-semibold tracking-wider transition-all shadow-md hover:shadow-lg">
                         ទាក់ទងមកយើងឥឡូវនេះ
                     </a>
                 </div>

@@ -7,9 +7,9 @@
             {{-- Column 1: Brand & Bio (Col-span 4) --}}
             <div class="lg:col-span-4 space-y-5">
                 <a href="{{ route('home') }}" class="group inline-flex items-center gap-3.5 transition-transform duration-300">
-                    <img src="{{ asset('images/logo.webp') }}" alt="ស្រីម៉ៅ​ មង្គល សម្អាងការ" class="h-12 sm:h-14 w-auto object-contain filter drop-shadow-[0_2px_8px_rgba(212,175,55,0.3)] transition-all duration-500 group-hover:scale-105 group-hover:drop-shadow-[0_4px_16px_rgba(212,175,55,0.6)]">
+                    <img src="{{ asset('images/logo.webp') }}" alt="ស្រីម៉ៅ មង្គល សម្អាងការ" class="h-12 sm:h-14 w-auto object-contain filter drop-shadow-[0_2px_8px_rgba(212,175,55,0.3)] transition-all duration-500 group-hover:scale-105 group-hover:drop-shadow-[0_4px_16px_rgba(212,175,55,0.6)]">
                     <div>
-                        <h4 class="text-base sm:text-lg font-fancy font-normal tracking-wide text-white leading-tight transition-colors duration-300 group-hover:text-[#f3e5ab]">ស្រីម៉ៅ​ មង្គល សម្អាងការ</h4>
+                        <h4 class="text-base sm:text-lg font-moulpali font-normal tracking-wide text-white leading-tight transition-colors duration-300 group-hover:text-[#f3e5ab]">ស្រីម៉ៅ មង្គល សម្អាងការ</h4>
                     </div>
                 </a>
 

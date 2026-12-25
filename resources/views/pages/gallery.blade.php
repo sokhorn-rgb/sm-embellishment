@@ -3,12 +3,12 @@
 @section('content')
 
 {{-- Page Header --}}
-<section class="bg-[#faf6f0] border-b border-stone-200/60 py-16 text-center">
+<section class="bg-[#faf6f0] dark:bg-[#14100c] border-b border-stone-200/60 dark:border-stone-800/80 py-16 text-center transition-colors duration-300">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-3">
-        <p class="text-xs font-sans tracking-widest text-[#9b7529] uppercase">
+        <p class="text-xs font-sans tracking-widest text-[#9b7529] dark:text-[#d4af37] uppercase">
             <a href="{{ route('home') }}" class="hover:text-[#b38728] transition-colors">ទំព័រដើម</a> / វិចិត្រសាល
         </p>
-        <h1 class="text-3xl sm:text-4xl md:text-5xl font-serif text-[#241e17] tracking-tight">
+        <h1 class="text-3xl sm:text-4xl md:text-5xl font-serif text-[#241e17] dark:text-stone-100 tracking-tight">
             វិចិត្រសាលរូបភាពសិល្បៈប៉ាក់ឌិន
         </h1>
         <div class="flex items-center justify-center gap-3 text-[#b38728] py-1">
@@ -19,14 +19,14 @@
             </svg>
             <span class="h-[1px] w-14 bg-gradient-to-l from-transparent via-[#b38728]/40 to-[#b38728]"></span>
         </div>
-        <p class="text-xs sm:text-sm text-stone-500 font-sans max-w-xl mx-auto pt-1 leading-relaxed">
+        <p class="text-xs sm:text-sm text-stone-500 dark:text-stone-400 font-sans max-w-xl mx-auto pt-1 leading-relaxed">
             ដំណើរទស្សនារូបភាពសិល្បៈប៉ាក់ឌិន បច្ចេកទេសដេរប៉ាក់កម្រិតខ្ពស់ និងសកម្មភាពក្នុងអាទឺលីយេរបស់យើង។
         </p>
     </div>
 </section>
 
 {{-- Gallery Masonry Section --}}
-<section class="py-20 bg-white">
+<section class="py-20 bg-white dark:bg-[#0c0a08] transition-colors duration-300">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {{-- Collection Filters --}}
@@ -35,7 +35,7 @@
             <button
                 type="button"
                 onclick="filterGallery('all')"
-                class="gallery-filter-btn px-6 py-2 rounded-sm text-xs font-sans font-semibold tracking-wider transition-all bg-[#b38728] text-white shadow-sm"
+                class="gallery-filter-btn px-6 py-2 rounded-sm text-xs font-sans font-semibold tracking-wider transition-all bg-[#b38728] text-white shadow-sm border border-[#b38728]"
                 data-collection="all"
             >
                 រូបភាពទាំងអស់
@@ -44,7 +44,7 @@
                 <button
                     type="button"
                     onclick="filterGallery('{{ Str::slug($col) }}')"
-                    class="gallery-filter-btn px-6 py-2 rounded-sm text-xs font-sans font-semibold tracking-wider transition-all bg-stone-100 text-stone-700 hover:bg-stone-200"
+                    class="gallery-filter-btn px-6 py-2 rounded-sm text-xs font-sans font-semibold tracking-wider transition-all bg-stone-100 dark:bg-[#18130e] text-stone-700 dark:text-stone-300 hover:bg-stone-200 dark:hover:bg-[#251d15] border border-stone-200 dark:border-stone-800"
                     data-collection="{{ Str::slug($col) }}"
                 >
                     {{ ucfirst($col) }}
@@ -107,10 +107,10 @@
                 @endphp
                 @foreach($demoImages as $demo)
                 <div class="gallery-card group overflow-hidden rounded-sm relative mb-6 break-inside-avoid">
-                    <div class="relative overflow-hidden rounded-sm {{ $demo[2] }} bg-stone-100 border border-stone-200 flex items-center justify-center p-8 text-center">
+                    <div class="relative overflow-hidden rounded-sm {{ $demo[2] }} bg-stone-100 dark:bg-[#18130e] border border-stone-200 dark:border-stone-800 flex items-center justify-center p-8 text-center">
                         <div>
-                            <span class="text-[10px] font-sans uppercase font-bold tracking-wider text-stone-400 block mb-1">{{ $demo[1] }}</span>
-                            <span class="text-sm font-serif font-bold text-stone-800">{{ $demo[0] }}</span>
+                            <span class="text-[10px] font-sans uppercase font-bold tracking-wider text-stone-400 dark:text-stone-500 block mb-1">{{ $demo[1] }}</span>
+                            <span class="text-sm font-serif font-bold text-stone-800 dark:text-stone-200">{{ $demo[0] }}</span>
                         </div>
                     </div>
                 </div>
@@ -136,9 +136,9 @@ function filterGallery(col) {
     const buttons = document.querySelectorAll('.gallery-filter-btn');
     buttons.forEach(btn => {
         if (btn.dataset.collection === col) {
-            btn.className = 'gallery-filter-btn px-6 py-2 rounded-sm text-xs font-sans font-semibold tracking-wider transition-all bg-[#b38728] text-white shadow-sm';
+            btn.className = 'gallery-filter-btn px-6 py-2 rounded-sm text-xs font-sans font-semibold tracking-wider transition-all bg-[#b38728] text-white shadow-sm border border-[#b38728]';
         } else {
-            btn.className = 'gallery-filter-btn px-6 py-2 rounded-sm text-xs font-sans font-semibold tracking-wider transition-all bg-stone-100 text-stone-700 hover:bg-stone-200';
+            btn.className = 'gallery-filter-btn px-6 py-2 rounded-sm text-xs font-sans font-semibold tracking-wider transition-all bg-stone-100 dark:bg-[#18130e] text-stone-700 dark:text-stone-300 hover:bg-stone-200 dark:hover:bg-[#251d15] border border-stone-200 dark:border-stone-800';
         }
     });
 

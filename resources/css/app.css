@@ -1,5 +1,7 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Moulpali&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap');
 @import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
 
 @source '../views';
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
@@ -48,9 +50,11 @@
 
 @theme {
     --font-sans: 'Kantumruy Pro', 'Montserrat', 'Inter', ui-sans-serif, system-ui, sans-serif;
-    --font-serif: 'KH ABC FANCY 11', 'KH ABC FANCY', 'Noto Serif Khmer', 'Cormorant Garamond', Georgia, serif;
-    --font-display: 'KH ABC FANCY 11', 'KH ABC FANCY', 'Noto Serif Khmer', 'Cormorant Garamond', Georgia, serif;
-    --font-fancy: 'KH ABC FANCY 11', 'KH ABC FANCY', 'Noto Serif Khmer', serif;
+    --font-serif: 'Moulpali', 'Noto Serif Khmer', 'Cormorant Garamond', Georgia, serif;
+    --font-display: 'Moulpali', 'Noto Serif Khmer', 'Cormorant Garamond', Georgia, serif;
+    --font-fancy: 'Moulpali', 'Noto Serif Khmer', 'Kantumruy Pro', serif;
+    --font-moulpali: 'Moulpali', sans-serif;
+    --font-title: 'Moulpali', sans-serif;
 
     --color-brand-50: #fbf8f0;
     --color-brand-100: #f6eedb;
@@ -81,9 +85,25 @@
     --color-surface-card: #241f19;
 }
 
-/* Smooth scrolling */
+/* Khmer Haute Couture Typography Scaling & Smooth Scrolling */
 html {
     scroll-behavior: smooth;
+    font-size: 15px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+@media (min-width: 640px) {
+    html {
+        font-size: 15.5px;
+    }
+}
+
+@media (min-width: 1024px) {
+    html {
+        font-size: 16px;
+    }
 }
 
 /* Custom scrollbar in couture champagne gold */
@@ -211,14 +231,39 @@ html {
     animation-delay: 0.6s;
 }
 
-/* Khmer Fancy Typography Utilities */
-.font-fancy {
-    font-family: 'KH ABC FANCY 11', 'KH ABC FANCY', 'Noto Serif Khmer', serif;
+/* Khmer Royal Typography Utilities: Moulpali (100% Google Fonts Unicode Compliant across iOS, Android, Mac & PC) */
+.moulpali-regular,
+.font-moulpali {
+    font-family: 'Moulpali', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.font-fancy,
+.font-title {
+    font-family: 'Moulpali', 'Noto Serif Khmer', serif;
+    font-weight: 400;
 }
 
 .font-fancy-italic {
-    font-family: 'KH ABC FANCY 11', 'KH ABC FANCY', 'Noto Serif Khmer', serif;
-    font-style: italic;
+    font-family: 'Moulpali', 'Noto Serif Khmer', serif;
+    font-style: normal;
+}
+
+/* All headings, titles and brand elements default to Moulpali */
+h1,
+h2,
+h3,
+h4 {
+    font-family: 'Moulpali', 'Noto Serif Khmer', Georgia, serif;
+}
+
+/* Navbar specific typography */
+#navbar,
+.nav-link,
+.mobile-nav-link,
+#nav-brand-title {
+    font-family: 'Moulpali', sans-serif;
 }
 
 /* ========================================================
@@ -260,10 +305,10 @@ html {
     position: relative;
     overflow: hidden;
     transition: background-color 0.5s cubic-bezier(0.16, 1, 0.3, 1),
-                color 0.5s cubic-bezier(0.16, 1, 0.3, 1),
-                border-color 0.5s cubic-bezier(0.16, 1, 0.3, 1),
-                box-shadow 0.5s cubic-bezier(0.16, 1, 0.3, 1),
-                transform 0.5s cubic-bezier(0.16, 1, 0.3, 1) !important;
+        color 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+        border-color 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+        box-shadow 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.5s cubic-bezier(0.16, 1, 0.3, 1) !important;
 }
 
 .btn-shimmer * {
@@ -277,14 +322,12 @@ html {
     left: 0;
     width: 70%;
     height: 100%;
-    background: linear-gradient(
-        90deg, 
-        transparent 0%, 
-        rgba(255, 255, 255, 0.05) 20%, 
-        rgba(255, 255, 255, 0.30) 50%, 
-        rgba(255, 255, 255, 0.05) 80%, 
-        transparent 100%
-    );
+    background: linear-gradient(90deg,
+            transparent 0%,
+            rgba(255, 255, 255, 0.05) 20%,
+            rgba(255, 255, 255, 0.30) 50%,
+            rgba(255, 255, 255, 0.05) 80%,
+            transparent 100%);
     transform: translateX(-160%) skewX(-20deg);
     pointer-events: none;
 }
@@ -761,6 +804,201 @@ html {
 }
 
 /* ========================================================
+   STYLE 8: HAUTE COUTURE NOCTURNE THEME (DARK MODE SYSTEM)
+   ======================================================== */
+
+.dark body {
+    background-color: #0c0a08 !important;
+    color: #f3ede2 !important;
+}
+
+/* Dark mode silk background surfaces */
+.dark .bg-silk-alabaster {
+    background: radial-gradient(ellipse at 50% 0%, #16120e 0%, #100d0a 55%, #0a0806 100%) !important;
+    border-color: rgba(212, 175, 55, 0.18) !important;
+}
+
+.dark .bg-silk-champagne {
+    background: radial-gradient(ellipse at 50% 15%, #181410 0%, #120e0a 55%, #0a0806 100%) !important;
+    border-color: rgba(212, 175, 55, 0.18) !important;
+}
+
+.dark .bg-silk-ivory {
+    background: linear-gradient(180deg, #14110d 0%, #0e0b08 50%, #0a0806 100%) !important;
+    border-color: rgba(212, 175, 55, 0.18) !important;
+}
+
+.dark .bg-silk-cashmere {
+    background: radial-gradient(ellipse at 50% 30%, #17130e 0%, #110d09 60%, #090705 100%) !important;
+    border-color: rgba(212, 175, 55, 0.18) !important;
+}
+
+/* Dark mode glassmorphic cards */
+.dark .glass-couture {
+    background: rgba(22, 18, 14, 0.78) !important;
+    border-color: rgba(212, 175, 55, 0.24) !important;
+    box-shadow: 0 16px 36px -12px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.05) inset !important;
+}
+
+.dark .glass-couture:hover {
+    background: rgba(30, 24, 18, 0.94) !important;
+    border-color: rgba(212, 175, 55, 0.6) !important;
+    box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.85), 0 0 24px rgba(212, 175, 55, 0.22) !important;
+}
+
+.dark .glass-couture-gold {
+    background: linear-gradient(145deg, rgba(34, 27, 18, 0.94) 0%, rgba(20, 16, 12, 0.9) 100%) !important;
+    border-color: rgba(212, 175, 55, 0.65) !important;
+    box-shadow: 0 24px 55px -12px rgba(0, 0, 0, 0.8), 0 0 28px rgba(212, 175, 55, 0.25) !important;
+}
+
+.dark .glass-couture-gold:hover {
+    border-color: rgba(255, 215, 0, 0.9) !important;
+    box-shadow: 0 28px 60px -12px rgba(0, 0, 0, 0.9), 0 0 35px rgba(212, 175, 55, 0.4) !important;
+}
+
+/* Dark mode typography */
+.dark h1,
+.dark h2,
+.dark h3,
+.dark h4,
+.dark h5,
+.dark h6 {
+    color: #f7f2ea;
+}
+
+.dark .text-stone-900,
+.dark .text-stone-800 {
+    color: #f7f2ea !important;
+}
+
+.dark .text-stone-700,
+.dark .text-stone-600 {
+    color: #d6ccbe !important;
+}
+
+.dark .text-stone-500 {
+    color: #a89f91 !important;
+}
+
+.dark .text-stone-400 {
+    color: #857c6e !important;
+}
+
+/* Dark mode borders and dividers */
+.dark .border-\[\#e8ddcb\],
+.dark .border-\[\#e8ddcb\]\/70,
+.dark .border-\[\#e8ddcb\]\/80,
+.dark .border-\[\#e6d6ba\],
+.dark .border-stone-200,
+.dark .border-stone-200\/60,
+.dark .border-stone-200\/70,
+.dark .border-stone-200\/80 {
+    border-color: rgba(212, 175, 55, 0.2) !important;
+}
+
+/* Pillar & feature icon circles in dark mode */
+.dark .pillar-card .w-16,
+.dark .pillar-card .w-14,
+.dark .w-16.bg-white\/80 {
+    background-color: rgba(20, 16, 12, 0.8) !important;
+    border-color: rgba(212, 175, 55, 0.35) !important;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Secondary outline buttons in dark mode */
+.dark a.bg-white\/90,
+.dark a.bg-white {
+    background-color: rgba(24, 20, 15, 0.9) !important;
+    color: #f3ece0 !important;
+    border-color: rgba(212, 175, 55, 0.35) !important;
+}
+
+.dark a.bg-white\/90:hover,
+.dark a.bg-white:hover {
+    background-color: #b38728 !important;
+    color: #ffffff !important;
+    border-color: #b38728 !important;
+}
+
+/* Badges and pills in dark mode */
+.dark .bg-white\/80 {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    color: #e8ddcb !important;
+    border-color: rgba(212, 175, 55, 0.3) !important;
+}
+
+/* Navbar in dark mode */
+.dark #navbar.bg-white\/95 {
+    background-color: rgba(14, 11, 8, 0.95) !important;
+    border-color: rgba(212, 175, 55, 0.2) !important;
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.6) !important;
+}
+
+.dark #navbar.bg-white\/95 #nav-brand-title {
+    color: #ffffff !important;
+}
+
+.dark #navbar.bg-white\/95 .nav-link {
+    color: #d6ccbe !important;
+}
+
+.dark #navbar.bg-white\/95 .nav-link:hover {
+    color: #d4af37 !important;
+}
+
+.dark #navbar.bg-white\/95 #mobile-menu-btn {
+    color: #f7f2ea !important;
+}
+
+.dark #mobile-menu {
+    background-color: rgba(14, 11, 8, 0.98) !important;
+    border-color: rgba(212, 175, 55, 0.25) !important;
+    color: #f7f2ea !important;
+}
+
+.dark #mobile-menu a {
+    color: #d6ccbe !important;
+}
+
+.dark #mobile-menu a:hover {
+    color: #d4af37 !important;
+}
+
+/* Input fields & textareas in dark mode */
+.dark input,
+.dark textarea,
+.dark select {
+    background-color: rgba(20, 16, 12, 0.85) !important;
+    border-color: rgba(212, 175, 55, 0.3) !important;
+    color: #f7f2ea !important;
+}
+
+.dark input:focus,
+.dark textarea:focus,
+.dark select:focus {
+    border-color: #d4af37 !important;
+    box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.25) !important;
+}
+
+/* Custom scrollbar in dark mode */
+.dark::-webkit-scrollbar-track,
+.dark body::-webkit-scrollbar-track {
+    background: #0e0c0a !important;
+}
+
+.dark::-webkit-scrollbar-thumb,
+.dark body::-webkit-scrollbar-thumb {
+    background: #5a4519 !important;
+}
+
+.dark::-webkit-scrollbar-thumb:hover,
+.dark body::-webkit-scrollbar-thumb:hover {
+    background: #b38728 !important;
+}
+
+
+/* ========================================================
    STYLE 7: HAUTE COUTURE SILK PAGE TRANSITION CURTAIN
    ======================================================== */
 #silk-page-curtain {
@@ -790,4 +1028,198 @@ html {
 #silk-page-curtain.curtain-ready-bottom {
     transform: translateY(100%) !important;
     transition: none !important;
+}
+
+/* ========================================================
+   STYLE 8: HAUTE COUTURE NOCTURNE THEME (DARK MODE SYSTEM)
+   ======================================================== */
+
+.dark body {
+    background-color: #0c0a08 !important;
+    color: #f3ede2 !important;
+}
+
+/* Dark mode silk background surfaces */
+.dark .bg-silk-alabaster {
+    background: radial-gradient(ellipse at 50% 0%, #16120e 0%, #100d0a 55%, #0a0806 100%) !important;
+    border-color: rgba(212, 175, 55, 0.18) !important;
+}
+
+.dark .bg-silk-champagne {
+    background: radial-gradient(ellipse at 50% 15%, #181410 0%, #120e0a 55%, #0a0806 100%) !important;
+    border-color: rgba(212, 175, 55, 0.18) !important;
+}
+
+.dark .bg-silk-ivory {
+    background: linear-gradient(180deg, #14110d 0%, #0e0b08 50%, #0a0806 100%) !important;
+    border-color: rgba(212, 175, 55, 0.18) !important;
+}
+
+.dark .bg-silk-cashmere {
+    background: radial-gradient(ellipse at 50% 30%, #17130e 0%, #110d09 60%, #090705 100%) !important;
+    border-color: rgba(212, 175, 55, 0.18) !important;
+}
+
+/* Dark mode glassmorphic cards */
+.dark .glass-couture {
+    background: rgba(22, 18, 14, 0.78) !important;
+    border-color: rgba(212, 175, 55, 0.24) !important;
+    box-shadow: 0 16px 36px -12px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.05) inset !important;
+}
+
+.dark .glass-couture:hover {
+    background: rgba(30, 24, 18, 0.94) !important;
+    border-color: rgba(212, 175, 55, 0.6) !important;
+    box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.85), 0 0 24px rgba(212, 175, 55, 0.22) !important;
+}
+
+.dark .glass-couture-gold {
+    background: linear-gradient(145deg, rgba(34, 27, 18, 0.94) 0%, rgba(20, 16, 12, 0.9) 100%) !important;
+    border-color: rgba(212, 175, 55, 0.65) !important;
+    box-shadow: 0 24px 55px -12px rgba(0, 0, 0, 0.8), 0 0 28px rgba(212, 175, 55, 0.25) !important;
+}
+
+.dark .glass-couture-gold:hover {
+    border-color: rgba(255, 215, 0, 0.9) !important;
+    box-shadow: 0 28px 60px -12px rgba(0, 0, 0, 0.9), 0 0 35px rgba(212, 175, 55, 0.4) !important;
+}
+
+/* Dark mode typography */
+.dark h1,
+.dark h2,
+.dark h3,
+.dark h4,
+.dark h5,
+.dark h6 {
+    color: #f7f2ea;
+}
+
+.dark .text-stone-900,
+.dark .text-stone-800 {
+    color: #f7f2ea !important;
+}
+
+.dark .text-stone-700,
+.dark .text-stone-600 {
+    color: #d6ccbe !important;
+}
+
+.dark .text-stone-500 {
+    color: #a89f91 !important;
+}
+
+.dark .text-stone-400 {
+    color: #857c6e !important;
+}
+
+/* Dark mode borders and dividers */
+.dark .border-\[\#e8ddcb\],
+.dark .border-\[\#e8ddcb\]\/70,
+.dark .border-\[\#e8ddcb\]\/80,
+.dark .border-\[\#e6d6ba\],
+.dark .border-stone-200,
+.dark .border-stone-200\/60,
+.dark .border-stone-200\/70,
+.dark .border-stone-200\/80 {
+    border-color: rgba(212, 175, 55, 0.2) !important;
+}
+
+/* Pillar & feature icon circles in dark mode */
+.dark .pillar-card .w-16,
+.dark .pillar-card .w-14,
+.dark .w-16.bg-white\/80 {
+    background-color: rgba(20, 16, 12, 0.8) !important;
+    border-color: rgba(212, 175, 55, 0.35) !important;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Secondary outline buttons in dark mode */
+.dark a.bg-white\/90,
+.dark a.bg-white {
+    background-color: rgba(24, 20, 15, 0.9) !important;
+    color: #f3ece0 !important;
+    border-color: rgba(212, 175, 55, 0.35) !important;
+}
+
+.dark a.bg-white\/90:hover,
+.dark a.bg-white:hover {
+    background-color: #b38728 !important;
+    color: #ffffff !important;
+    border-color: #b38728 !important;
+}
+
+/* Badges and pills in dark mode */
+.dark .bg-white\/80 {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    color: #e8ddcb !important;
+    border-color: rgba(212, 175, 55, 0.3) !important;
+}
+
+/* Navbar in dark mode */
+.dark #navbar.bg-white\/95 {
+    background-color: rgba(14, 11, 8, 0.95) !important;
+    border-color: rgba(212, 175, 55, 0.2) !important;
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.6) !important;
+}
+
+.dark #navbar.bg-white\/95 #nav-brand-title {
+    color: #ffffff !important;
+}
+
+.dark #navbar.bg-white\/95 .nav-link {
+    color: #d6ccbe !important;
+}
+
+.dark #navbar.bg-white\/95 .nav-link:hover {
+    color: #d4af37 !important;
+}
+
+.dark #navbar.bg-white\/95 #mobile-menu-btn {
+    color: #f7f2ea !important;
+}
+
+.dark #mobile-menu {
+    background-color: rgba(14, 11, 8, 0.98) !important;
+    border-color: rgba(212, 175, 55, 0.25) !important;
+    color: #f7f2ea !important;
+}
+
+.dark #mobile-menu a {
+    color: #d6ccbe !important;
+}
+
+.dark #mobile-menu a:hover {
+    color: #d4af37 !important;
+}
+
+/* Input fields & textareas in dark mode */
+.dark input,
+.dark textarea,
+.dark select {
+    background-color: rgba(20, 16, 12, 0.85) !important;
+    border-color: rgba(212, 175, 55, 0.3) !important;
+    color: #f7f2ea !important;
+}
+
+.dark input:focus,
+.dark textarea:focus,
+.dark select:focus {
+    border-color: #d4af37 !important;
+    box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.25) !important;
+}
+
+/* Custom scrollbar in dark mode */
+.dark::-webkit-scrollbar-track,
+.dark body::-webkit-scrollbar-track {
+    background: #0e0c0a !important;
+}
+
+.dark::-webkit-scrollbar-thumb,
+.dark body::-webkit-scrollbar-thumb {
+    background: #5a4519 !important;
+}
+
+.dark::-webkit-scrollbar-thumb:hover,
+.dark body::-webkit-scrollbar-thumb:hover {
+    background: #b38728 !important;
 }

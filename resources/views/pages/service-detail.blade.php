@@ -3,23 +3,23 @@
 @section('content')
 
 {{-- Breadcrumb Header --}}
-<section class="bg-[#faf6f0] border-b border-stone-200/60 py-12">
+<section class="bg-[#faf6f0] dark:bg-[#14100c] border-b border-stone-200/60 dark:border-stone-800/80 py-12 transition-colors duration-300">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-2">
-        <p class="text-xs font-sans tracking-widest text-[#9b7529] uppercase">
+        <p class="text-xs font-sans tracking-widest text-[#9b7529] dark:text-[#d4af37] uppercase">
             <a href="{{ route('home') }}" class="hover:text-[#b38728] transition-colors">ទំព័រដើម</a>
             <span class="mx-2">/</span>
             <a href="{{ route('services') }}" class="hover:text-[#b38728] transition-colors">សេវាកម្ម</a>
             <span class="mx-2">/</span>
-            <span class="text-stone-700 font-semibold">{{ $service->title }}</span>
+            <span class="text-stone-700 dark:text-stone-300 font-semibold">{{ $service->title }}</span>
         </p>
-        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-serif text-[#241e17] tracking-tight">
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-serif text-[#241e17] dark:text-stone-100 tracking-tight">
             {{ $service->title }}
         </h1>
     </div>
 </section>
 
 {{-- Service Details --}}
-<section class="py-20 bg-white">
+<section class="py-20 bg-white dark:bg-[#0c0a08] transition-colors duration-300">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
             
@@ -27,18 +27,18 @@
             <div class="lg:col-span-2">
                 {{-- Hero Image --}}
                 @if($service->thumbnail)
-                    <div class="rounded-sm overflow-hidden shadow-md border border-stone-200 mb-10 aspect-[16/9]">
+                    <div class="rounded-sm overflow-hidden shadow-md border border-stone-200 dark:border-stone-800 mb-10 aspect-[16/9] bg-stone-100 dark:bg-stone-900">
                         <img src="{{ asset('storage/' . $service->thumbnail) }}" alt="{{ $service->title }}" class="w-full h-full object-cover">
                     </div>
                 @endif
 
                 @if($service->short_description)
-                    <p class="text-base sm:text-lg text-stone-800 font-serif leading-relaxed mb-8">
+                    <p class="text-base sm:text-lg text-stone-800 dark:text-stone-200 font-serif leading-relaxed mb-8">
                         {{ $service->short_description }}
                     </p>
                 @endif
 
-                <div class="text-xs sm:text-sm text-stone-600 font-sans leading-relaxed space-y-5 mb-12">
+                <div class="text-xs sm:text-sm text-stone-600 dark:text-stone-300 font-sans leading-relaxed space-y-5 mb-12">
                     @if($service->description)
                         {!! nl2br(e($service->description)) !!}
                     @else
@@ -52,34 +52,34 @@
                 </div>
 
                 {{-- Capabilities Grid --}}
-                <div class="bg-[#faf6f0] rounded-sm p-8 border border-stone-200 mb-12">
-                    <h3 class="text-base sm:text-lg font-serif font-bold text-stone-900 mb-6">
+                <div class="bg-[#faf6f0] dark:bg-[#18130e] rounded-sm p-8 border border-stone-200 dark:border-stone-800 mb-12">
+                    <h3 class="text-base sm:text-lg font-serif font-bold text-stone-900 dark:text-stone-100 mb-6">
                         លក្ខណៈពិសេសនៃសេវាកម្មនេះ
                     </h3>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div class="flex items-start gap-3">
-                            <div class="w-5 h-5 rounded-full bg-[#b38728]/15 text-[#b38728] flex items-center justify-center shrink-0 mt-0.5">
+                            <div class="w-5 h-5 rounded-full bg-[#b38728]/15 text-[#b38728] dark:text-[#d4af37] flex items-center justify-center shrink-0 mt-0.5">
                                 <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
                             </div>
-                            <span class="text-xs font-sans text-stone-700 font-medium">គំរូតេស្តក្រណាត់ប៉ាក់ផ្ទាល់</span>
+                            <span class="text-xs font-sans text-stone-700 dark:text-stone-300 font-medium">គំរូតេស្តក្រណាត់ប៉ាក់ផ្ទាល់</span>
                         </div>
                         <div class="flex items-start gap-3">
-                            <div class="w-5 h-5 rounded-full bg-[#b38728]/15 text-[#b38728] flex items-center justify-center shrink-0 mt-0.5">
+                            <div class="w-5 h-5 rounded-full bg-[#b38728]/15 text-[#b38728] dark:text-[#d4af37] flex items-center justify-center shrink-0 mt-0.5">
                                 <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
                             </div>
-                            <span class="text-xs font-sans text-stone-700 font-medium">វត្ថុធាតុដើមគុណភាពខ្ពស់នាំចូល</span>
+                            <span class="text-xs font-sans text-stone-700 dark:text-stone-300 font-medium">វត្ថុធាតុដើមគុណភាពខ្ពស់នាំចូល</span>
                         </div>
                         <div class="flex items-start gap-3">
-                            <div class="w-5 h-5 rounded-full bg-[#b38728]/15 text-[#b38728] flex items-center justify-center shrink-0 mt-0.5">
+                            <div class="w-5 h-5 rounded-full bg-[#b38728]/15 text-[#b38728] dark:text-[#d4af37] flex items-center justify-center shrink-0 mt-0.5">
                                 <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
                             </div>
-                            <span class="text-xs font-sans text-stone-700 font-medium">ការផលិតគំរូសាកល្បងលម្អិត</span>
+                            <span class="text-xs font-sans text-stone-700 dark:text-stone-300 font-medium">ការផលិតគំរូសាកល្បងលម្អិត</span>
                         </div>
                         <div class="flex items-start gap-3">
-                            <div class="w-5 h-5 rounded-full bg-[#b38728]/15 text-[#b38728] flex items-center justify-center shrink-0 mt-0.5">
+                            <div class="w-5 h-5 rounded-full bg-[#b38728]/15 text-[#b38728] dark:text-[#d4af37] flex items-center justify-center shrink-0 mt-0.5">
                                 <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
                             </div>
-                            <span class="text-xs font-sans text-stone-700 font-medium">ការត្រួតពិនិត្យគុណភាពម៉ត់ចត់</span>
+                            <span class="text-xs font-sans text-stone-700 dark:text-stone-300 font-medium">ការត្រួតពិនិត្យគុណភាពម៉ត់ចត់</span>
                         </div>
                     </div>
                 </div>
@@ -131,10 +131,10 @@
                 </div>
 
                 {{-- Contact Info Box --}}
-                <div class="bg-[#faf6f0] p-6 rounded-sm border border-stone-200 space-y-2">
-                    <h4 class="font-serif font-bold text-stone-900 text-sm">ត្រូវការជំនួយបន្ទាន់?</h4>
-                    <p class="text-xs text-stone-500 font-sans leading-relaxed">ទាក់ទងដោយផ្ទាល់ជាមួយប្រធានជាងជំនាញរបស់យើង សម្រាប់គម្រោងសម្លៀកបំពាក់បន្ទាន់។</p>
-                    <a href="mailto:info@sm-embellishment.com" class="text-xs font-sans font-semibold text-[#b38728] hover:underline block pt-1">
+                <div class="bg-[#faf6f0] dark:bg-[#18130e] p-6 rounded-sm border border-stone-200 dark:border-stone-800 space-y-2">
+                    <h4 class="font-serif font-bold text-stone-900 dark:text-stone-100 text-sm">ត្រូវការជំនួយបន្ទាន់?</h4>
+                    <p class="text-xs text-stone-500 dark:text-stone-400 font-sans leading-relaxed">ទាក់ទងដោយផ្ទាល់ជាមួយប្រធានជាងជំនាញរបស់យើង សម្រាប់គម្រោងសម្លៀកបំពាក់បន្ទាន់។</p>
+                    <a href="mailto:info@sm-embellishment.com" class="text-xs font-sans font-semibold text-[#b38728] dark:text-[#d4af37] hover:underline block pt-1">
                         info@sm-embellishment.com
                     </a>
                 </div>
@@ -144,14 +144,14 @@
 
         {{-- Related Services --}}
         @if($relatedServices->isNotEmpty())
-        <div class="mt-20 pt-16 border-t border-stone-200">
-            <h2 class="text-2xl font-serif text-stone-900 mb-8">សេវាកម្មពាក់ព័ន្ធផ្សេងទៀត</h2>
+        <div class="mt-20 pt-16 border-t border-stone-200 dark:border-stone-800">
+            <h2 class="text-2xl font-serif text-stone-900 dark:text-stone-100 mb-8">សេវាកម្មពាក់ព័ន្ធផ្សេងទៀត</h2>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                 @foreach($relatedServices as $rel)
-                    <a href="{{ route('services.detail', $rel->slug) }}" class="group bg-[#fdfcfb] p-6 rounded-sm border border-stone-200 hover:border-[#b38728] hover:shadow-md transition-all">
-                        <h4 class="font-serif font-bold text-stone-900 group-hover:text-[#b38728] transition-colors mb-2">{{ $rel->title }}</h4>
-                        <p class="text-xs text-stone-500 font-sans line-clamp-2 mb-4 leading-relaxed">{{ $rel->short_description ?? Str::limit($rel->description, 80) }}</p>
-                        <span class="text-xs font-sans font-semibold text-[#b38728] inline-flex items-center gap-1 group-hover:gap-2 transition-all">
+                    <a href="{{ route('services.detail', $rel->slug) }}" class="group bg-[#fdfcfb] dark:bg-[#18130e] p-6 rounded-sm border border-stone-200 dark:border-stone-800 hover:border-[#b38728] dark:hover:border-[#d4af37] hover:shadow-md transition-all">
+                        <h4 class="font-serif font-bold text-stone-900 dark:text-stone-100 group-hover:text-[#b38728] dark:group-hover:text-[#d4af37] transition-colors mb-2">{{ $rel->title }}</h4>
+                        <p class="text-xs text-stone-500 dark:text-stone-400 font-sans line-clamp-2 mb-4 leading-relaxed">{{ $rel->short_description ?? Str::limit($rel->description, 80) }}</p>
+                        <span class="text-xs font-sans font-semibold text-[#b38728] dark:text-[#d4af37] inline-flex items-center gap-1 group-hover:gap-2 transition-all">
                             ស្វែងយល់បន្ថែម →
                         </span>
                     </a>

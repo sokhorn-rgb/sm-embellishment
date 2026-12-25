@@ -3,12 +3,12 @@
 @section('content')
 
 {{-- Page Header --}}
-<section class="bg-[#faf6f0] border-b border-stone-200/60 py-16 text-center">
+<section class="bg-[#faf6f0] dark:bg-[#14100c] border-b border-stone-200/60 dark:border-stone-800/80 py-16 text-center transition-colors duration-300">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-3">
-        <p class="text-xs font-sans tracking-widest text-[#9b7529] uppercase">
+        <p class="text-xs font-sans tracking-widest text-[#9b7529] dark:text-[#d4af37] uppercase">
             <a href="{{ route('home') }}" class="hover:text-[#b38728] transition-colors">ទំព័រដើម</a> / ស្នាដៃ
         </p>
-        <h1 class="text-3xl sm:text-4xl md:text-5xl font-serif text-[#241e17] tracking-tight">
+        <h1 class="text-3xl sm:text-4xl md:text-5xl font-serif text-[#241e17] dark:text-stone-100 tracking-tight">
             កម្រងស្នាដៃប៉ាក់ឌិនឆ្នើមៗ
         </h1>
         <div class="flex items-center justify-center gap-3 text-[#b38728] py-1">
@@ -19,14 +19,14 @@
             </svg>
             <span class="h-[1px] w-14 bg-gradient-to-l from-transparent via-[#b38728]/40 to-[#b38728]"></span>
         </div>
-        <p class="text-xs sm:text-sm text-stone-500 font-sans max-w-xl mx-auto pt-1 leading-relaxed">
+        <p class="text-xs sm:text-sm text-stone-500 dark:text-stone-400 font-sans max-w-xl mx-auto pt-1 leading-relaxed">
             បណ្តុំស្នាដៃសិល្បៈប៉ាក់ឌិនដោយដៃ រ៉ូបមង្គលការ និងសម្លៀកបំពាក់ដើរបង្ហាញម៉ូដកម្រិតខ្ពស់។
         </p>
     </div>
 </section>
 
 {{-- Gallery Section with Category Filter --}}
-<section class="py-20 bg-white">
+<section class="py-20 bg-white dark:bg-[#0c0a08] transition-colors duration-300">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {{-- Category Filter Pills --}}
@@ -34,7 +34,7 @@
             <button
                 type="button"
                 onclick="filterPortfolio('all')"
-                class="portfolio-filter-btn px-6 py-2 rounded-sm text-xs font-sans font-semibold tracking-wider transition-all bg-[#b38728] text-white shadow-sm"
+                class="portfolio-filter-btn px-6 py-2 rounded-sm text-xs font-sans font-semibold tracking-wider transition-all bg-[#b38728] text-white shadow-sm border border-[#b38728]"
                 data-category="all"
             >
                 ស្នាដៃទាំងអស់
@@ -43,7 +43,7 @@
                 <button
                     type="button"
                     onclick="filterPortfolio('{{ Str::slug($category) }}')"
-                    class="portfolio-filter-btn px-6 py-2 rounded-sm text-xs font-sans font-semibold tracking-wider transition-all bg-stone-100 text-stone-700 hover:bg-stone-200"
+                    class="portfolio-filter-btn px-6 py-2 rounded-sm text-xs font-sans font-semibold tracking-wider transition-all bg-stone-100 dark:bg-[#18130e] text-stone-700 dark:text-stone-300 hover:bg-stone-200 dark:hover:bg-[#251d15] border border-stone-200 dark:border-stone-800"
                     data-category="{{ Str::slug($category) }}"
                 >
                     {{ ucfirst($category) }}
@@ -96,10 +96,10 @@
                 @endphp
                 @foreach($demoItems as $demo)
                 <div class="portfolio-item group overflow-hidden rounded-sm relative mb-6 break-inside-avoid">
-                    <div class="relative overflow-hidden rounded-sm {{ $demo[2] }} bg-stone-100 border border-stone-200 flex items-center justify-center p-8 text-center">
+                    <div class="relative overflow-hidden rounded-sm {{ $demo[2] }} bg-stone-100 dark:bg-[#18130e] border border-stone-200 dark:border-stone-800 flex items-center justify-center p-8 text-center">
                         <div>
-                            <span class="text-[10px] font-sans uppercase font-bold tracking-wider text-stone-400 block mb-1">{{ $demo[1] }}</span>
-                            <h3 class="text-base font-serif font-bold text-stone-800">{{ $demo[0] }}</h3>
+                            <span class="text-[10px] font-sans uppercase font-bold tracking-wider text-stone-400 dark:text-stone-500 block mb-1">{{ $demo[1] }}</span>
+                            <h3 class="text-base font-serif font-bold text-stone-800 dark:text-stone-200">{{ $demo[0] }}</h3>
                         </div>
                     </div>
                 </div>
@@ -114,9 +114,9 @@ function filterPortfolio(category) {
     const buttons = document.querySelectorAll('.portfolio-filter-btn');
     buttons.forEach(btn => {
         if (btn.dataset.category === category) {
-            btn.className = 'portfolio-filter-btn px-6 py-2 rounded-sm text-xs font-sans font-semibold tracking-wider transition-all bg-[#b38728] text-white shadow-sm';
+            btn.className = 'portfolio-filter-btn px-6 py-2 rounded-sm text-xs font-sans font-semibold tracking-wider transition-all bg-[#b38728] text-white shadow-sm border border-[#b38728]';
         } else {
-            btn.className = 'portfolio-filter-btn px-6 py-2 rounded-sm text-xs font-sans font-semibold tracking-wider transition-all bg-stone-100 text-stone-700 hover:bg-stone-200';
+            btn.className = 'portfolio-filter-btn px-6 py-2 rounded-sm text-xs font-sans font-semibold tracking-wider transition-all bg-stone-100 dark:bg-[#18130e] text-stone-700 dark:text-stone-300 hover:bg-stone-200 dark:hover:bg-[#251d15] border border-stone-200 dark:border-stone-800';
         }
     });
 
